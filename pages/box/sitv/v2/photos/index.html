@@ -1,33 +1,169 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><div id="myscoll"></div><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"><title>照片儿 | 🌙Nightyping</title><meta name="keywords" content="Nightyping,nightyping,NightTyping,夜以继译,SITV,sitv,Royster,RoytserT,技术，生活与美好,博客,个人博客,Blog,blog,hexo,Hexo"><meta name="author" content="Royster"><meta name="copyright" content="Royster"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="有东西被加密了, 请输入密码查看.">
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>照片儿 | 🌙Nightyping</title><meta name="author" content="Royster"><meta name="copyright" content="Royster"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="有东西被加密了, 请输入密码查看.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="照片儿">
 <meta property="og:url" content="https://www.iuoyt.com/pages/box/sitv/v2/photos/index.html">
 <meta property="og:site_name" content="🌙Nightyping">
 <meta property="og:description" content="有东西被加密了, 请输入密码查看.">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://oss.iuoyt.com/img/default_cover/067.webp">
+<meta property="og:image" content="https://www.iuoyt.com/assets/brand/avatar.webp">
 <meta property="article:published_time" content="2023-07-15T09:44:14.000Z">
-<meta property="article:modified_time" content="2025-01-04T04:29:03.252Z">
+<meta property="article:modified_time" content="2026-12-19T04:48:25.695Z">
 <meta property="article:author" content="Royster">
 <meta property="article:tag" content="Nightyping,nightyping,NightTyping,夜以继译,SITV,sitv,Royster,RoytserT,技术，生活与美好,博客,个人博客,Blog,blog,hexo,Hexo">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://oss.iuoyt.com/img/default_cover/067.webp"><link rel="shortcut icon" href="https://oss.iuoyt.com/icon/favicon-rs32.ico"><link rel="canonical" href="https://www.iuoyt.com/pages/box/sitv/v2/photos/index.html"><link rel="preconnect" href="//fastly.jsdelivr.net"/><link rel="preconnect" href="//hm.baidu.com"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="google-site-verification" content="rQ6Jyb3J-HrgV7Xdz_4ktcVoWktwNRcMRGIVf6HPDIw"/><meta name="baidu-site-verification" content="codeva-qcq47P1S9d"/><meta name="msvalidate.01" content="AF2B266618C7BF3480CA8442E359FC9D"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/font-awesome_v6_css_all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/fancybox.min.css" media="print" onload="this.media='all'"><script>var _hmt = _hmt || [];
-(function() {
-  var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?f07e4c247a33bb8cc369f37137ab5dcb";
-  var s = document.getElementsByTagName("script")[0]; 
-  s.parentNode.insertBefore(hm, s);
-})();
-</script><script>const GLOBAL_CONFIG = { 
+<meta name="twitter:image" content="https://www.iuoyt.com/assets/brand/avatar.webp"><script type="application/ld+json"></script><link rel="shortcut icon" href="/assets/brand/favicon.ico"><link rel="canonical" href="https://www.iuoyt.com/pages/box/sitv/v2/photos/index.html"><meta name="google-site-verification" content="rQ6Jyb3J-HrgV7Xdz_4ktcVoWktwNRcMRGIVf6HPDIw"/><meta name="baidu-site-verification" content="codeva-qcq47P1S9d"/><meta name="msvalidate.01" content="AF2B266618C7BF3480CA8442E359FC9D"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/assets/vendor/cdnjs/font-awesome/7.3.1/css/all.min.css"><link rel="stylesheet" href="/assets/vendor/cdnjs/fancyapps-ui/6.1.15/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          const hour = new Date().getHours()
+          const start = 8
+          const end = 19
+          const isNight =
+            start < end
+                ? hour < start || hour >= end
+                : hour >= start || hour < end
+          if (theme === undefined) isNight ? activateDarkMode() : activateLightMode()
+          else theme === 'light' ? activateLightMode() : activateDarkMode()
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
   root: '/',
   algolia: undefined,
-  localSearch: {"path":"/search.xml","preload":true,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  localSearch: {"path":"/search.xml","preload":true,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
   translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简"},
-  noticeOutdate: {"limitDay":365,"position":"top","messagePrev":"距离文章发表已经过去了","messageNext":"天，文章的部分内容可能已经过期，请注意辨别！"},
-  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":230},
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":230,"highlightFullpage":false,"highlightMacStyle":true},
   copy: {
     success: '复制成功',
-    error: '复制错误',
+    error: '复制失败',
     noSupport: '浏览器不支持'
   },
   relativeDate: {
@@ -35,7 +171,7 @@
     post: false
   },
   runtime: '',
-  date_suffix: {
+  dateSuffix: {
     just: '刚刚',
     min: '分钟前',
     hour: '小时前',
@@ -45,129 +181,57 @@
   copyright: {"limitCount":300,"languages":{"author":"作者: Royster","link":"链接: ","source":"来源: 🌙Nightyping","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
   lightbox: 'fancybox',
   Snackbar: undefined,
-  source: {
-    justifiedGallery: {
-      js: 'https://cdnjs.cloudflare.com/ajax/libs/flickr-justified-gallery/2.1.2/fjGallery.min.js',
-      css: 'https://cdnjs.cloudflare.com/ajax/libs/flickr-justified-gallery/2.1.2/fjGallery.min.css'
-    }
+  infinitegrid: {
+    js: '/assets/vendor/cdnjs/egjs-infinitegrid/4.13.1/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
   },
   isPhotoFigcaption: false,
-  islazyload: true,
+  islazyloadPlugin: true,
   isAnchor: false,
   percent: {
     toc: false,
-  }
+    rightside: false,
+  },
+  autoDarkmode: false
 }</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
   title: '照片儿',
-  isPost: false,
-  isHome: false,
   isHighlightShrink: false,
   isToc: false,
-  postUpdate: '2025-01-04 12:29:03'
-}</script><noscript><style type="text/css">
-  #nav {
-    opacity: 1
-  }
-  .justified-gallery img {
-    opacity: 1
-  }
-
-  #recent-posts time,
-  #post-meta time {
-    display: inline !important
-  }
-</style></noscript><script>(win=>{
-    win.saveToLocal = {
-      set: function setWithExpiry(key, value, ttl) {
-        if (ttl === 0) return
-        const now = new Date()
-        const expiryDay = ttl * 86400000
-        const item = {
-          value: value,
-          expiry: now.getTime() + expiryDay,
-        }
-        localStorage.setItem(key, JSON.stringify(item))
-      },
-
-      get: function getWithExpiry(key) {
-        const itemStr = localStorage.getItem(key)
-
-        if (!itemStr) {
-          return undefined
-        }
-        const item = JSON.parse(itemStr)
-        const now = new Date()
-
-        if (now.getTime() > item.expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return item.value
-      }
+  pageType: 'page'
+}</script><link rel="stylesheet" href="/css/nightyping-background.css"><link rel="stylesheet" href="/css/nightyping-cards.css"><link rel="stylesheet" href="/css/nightyping-pages.css"><link rel="stylesheet" href="/css/nightyping-experience.css"><link rel="stylesheet" href="/css/nightyping-navigation.css"><!-- hexo injector head_end start --><link rel="stylesheet" href="/assets/legacy/resource/stylesheet/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="/assets/legacy/resource/stylesheet/tag_plugins.css" media="defer" onload="this.media='all'"><script src="/assets/legacy/resource/javascript/carousel-touch.js"></script><link rel="stylesheet" href="/assets/legacy/resource/stylesheet/swiper.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/assets/legacy/resource/stylesheet/swiperstyle.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/assets/legacy/resource/stylesheet/gitcalendar.css" media="print" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 6.3.0"><link rel="alternate" href="/atom.xml" title="🌙Nightyping" type="application/atom+xml">
+</head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
     }
-  
-    win.getScript = url => new Promise((resolve, reject) => {
-      const script = document.createElement('script')
-      script.src = url
-      script.async = true
-      script.onerror = reject
-      script.onload = script.onreadystatechange = function() {
-        const loadState = this.readyState
-        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
-        script.onload = script.onreadystatechange = null
-        resolve()
-      }
-      document.head.appendChild(script)
-    })
-  
-    win.getCSS = url => new Promise((resolve, reject) => {
-      const link = document.createElement('link')
-      link.rel = 'stylesheet'
-      link.href = url
-      link.onload = () => resolve()
-      link.onerror = () => reject()
-      document.head.appendChild(link)
-    })
-  
-      win.activateDarkMode = function () {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      win.activateLightMode = function () {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'ffffff')
-        }
-      }
-      const t = saveToLocal.get('theme')
-    
-          const now = new Date()
-          const hour = now.getHours()
-          const isNight = hour <= 6 || hour >= 18
-          if (t === undefined) isNight ? activateDarkMode() : activateLightMode()
-          else if (t === 'light') activateLightMode()
-          else activateDarkMode()
-        
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        if (asideStatus === 'hide') {
-          document.documentElement.classList.add('hide-aside')
-        } else {
-          document.documentElement.classList.remove('hide-aside')
-        }
-      }
-    
-    const detectApple = () => {
-      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-    })(window)</script><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-5W34PSP7F9"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-5W34PSP7F9'); </script><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/index.css"><meta name="description" content="人生须有抵岸的力量🌊也不乏漂游的浪漫⛵ | 欢迎来到Royster的个人博客，这里记录了我的生活点滴"><style id="themeColor"></style><style id="rightSide"></style><style id="transPercent"></style><style id="blurNum"></style><style id="settingStyle"></style><span id="fps"></span><style id="defineBg"></style><style id="menu_shadow"></style><script src="/js/utils/checkBrowser.js"><script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"3FI49W6PtxRahPCr",ck:"3FI49W6PtxRahPCr",autoTrack:true})</script><script src="https://oss.iuoyt.com/resource/javascript/echarts.min.js"></script><script src="https://oss.iuoyt.com/resource/javascript/china.js"></script><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/katex.min.css"><script defer src="https://oss.iuoyt.com/resource/javascript/katex.min.js"></script><script defer src="https://oss.iuoyt.com/resource/javascript/auto-render.min.js"></script><script type="text/javascript" src="https://player.dogecloud.com/js/loader"></script><link rel="stylesheet" href="/css/essay_page/essay_page.css"><script async data-pjax src="/js/jike/jike.js"></script><script async data-pjax src="/js/jike/waterfall.js"></script><script src="/js/qexo_friends.js"></script><link rel="stylesheet" href="https://cdn1.tianli0.top/gh/zhheo/Post-Abstract-AI@0.18.1/tianli_gpt.css"><svg aria-hidden="true" style="position:absolute; overflow:hidden; width:0; height:0"><symbol id="icon-sun" viewBox="0 0 1024 1024"><path d="M960 512l-128 128v192h-192l-128 128-128-128H192v-192l-128-128 128-128V192h192l128-128 128 128h192v192z" fill="#FFD878" p-id="8420"></path><path d="M736 512a224 224 0 1 0-448 0 224 224 0 1 0 448 0z" fill="#FFE4A9" p-id="8421"></path><path d="M512 109.248L626.752 224H800v173.248L914.752 512 800 626.752V800h-173.248L512 914.752 397.248 800H224v-173.248L109.248 512 224 397.248V224h173.248L512 109.248M512 64l-128 128H192v192l-128 128 128 128v192h192l128 128 128-128h192v-192l128-128-128-128V192h-192l-128-128z" fill="#4D5152" p-id="8422"></path><path d="M512 320c105.888 0 192 86.112 192 192s-86.112 192-192 192-192-86.112-192-192 86.112-192 192-192m0-32a224 224 0 1 0 0 448 224 224 0 0 0 0-448z" fill="#4D5152" p-id="8423"></path></symbol><symbol id="icon-moon" viewBox="0 0 1024 1024"><path d="M611.370667 167.082667a445.013333 445.013333 0 0 1-38.4 161.834666 477.824 477.824 0 0 1-244.736 244.394667 445.141333 445.141333 0 0 1-161.109334 38.058667 85.077333 85.077333 0 0 0-65.066666 135.722666A462.08 462.08 0 1 0 747.093333 102.058667a85.077333 85.077333 0 0 0-135.722666 65.024z" fill="#FFB531" p-id="11345"></path><path d="M329.728 274.133333l35.157333-35.157333a21.333333 21.333333 0 1 0-30.165333-30.165333l-35.157333 35.157333-35.114667-35.157333a21.333333 21.333333 0 0 0-30.165333 30.165333l35.114666 35.157333-35.114666 35.157334a21.333333 21.333333 0 1 0 30.165333 30.165333l35.114667-35.157333 35.157333 35.157333a21.333333 21.333333 0 1 0 30.165333-30.165333z" fill="#030835" p-id="11346"></path></symbol></svg><!-- hexo injector head_end start --><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/swiper.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/swiperstyle.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/animate.min.css" media="print" onload="this.media='screen'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/gitcalendar.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://oss.iuoyt.com/resource/stylesheet/tag_plugins.css" media="defer" onload="this.media='all'"><script src="https://oss.iuoyt.com/resource/javascript/carousel-touch.js"></script><!-- hexo injector head_end end --><meta name="generator" content="Hexo 6.3.0"><link rel="alternate" href="/atom.xml" title="🌙Nightyping" type="application/atom+xml">
-</head><body><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><div class="loading-img"></div><div class="loading-image-dot"></div></div></div><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://oss.iuoyt.com/resource/elements/avatar.webp" onerror="onerror=null;src='/assets/r1.jpg'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">49</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">25</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-xiaofangzi"></use></svg><span class="menu_word" style="font-size:17px"> 首页</span></a></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-bowenzhuti"></use></svg><span class="menu_word" style="font-size:17px"> 文章</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-guidang">                   </use></svg><span class="menu_word" style="font-size:17px"> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-biaoqian">                   </use></svg><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-fenlei">                   </use></svg><span class="menu_word" style="font-size:17px"> 分类</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-gongjuxiang"></use></svg><span class="menu_word" style="font-size:17px"> 百宝箱</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/box/gallery/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-tubiaozhizuomoban-">                   </use></svg><span class="menu_word" style="font-size:17px"> 画廊</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/navigation/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-zhishipai">                   </use></svg><span class="menu_word" style="font-size:17px"> 网站导航</span></a></li><li><a class="site-page child faa-parent animated-hover" target="_blank" rel="noopener" href="https://pan.iuoyt.com/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-yunduan">                   </use></svg><span class="menu_word" style="font-size:17px"> 云盘</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/sitv/v2/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-TV">                   </use></svg><span class="menu_word" style="font-size:17px"> SITV</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-shejiaoxinxi"></use></svg><span class="menu_word" style="font-size:17px"> 社交</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/social/moments/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-pengyouquan">                   </use></svg><span class="menu_word" style="font-size:17px"> 朋友圈</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/message-board/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-liuyanmoban">                   </use></svg><span class="menu_word" style="font-size:17px"> 留言板</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/links/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-liuchengguanli-copy">                   </use></svg><span class="menu_word" style="font-size:17px"> 友链</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-guanyu"></use></svg><span class="menu_word" style="font-size:17px"> 关于</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/about/census/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-zhuzhuangtu">                   </use></svg><span class="menu_word" style="font-size:17px"> 数据</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/site/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-bokezhuanjia">                   </use></svg><span class="menu_word" style="font-size:17px"> 网站</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/me/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-iconzhengli-">                   </use></svg><span class="menu_word" style="font-size:17px"> 我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/update-records/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-he_22caozuojilu">                   </use></svg><span class="menu_word" style="font-size:17px"> 日志</span></a></li></ul></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog_name"><a id="site-name" href="/">🌙Nightyping</a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-xiaofangzi"></use></svg><span class="menu_word" style="font-size:17px"> 首页</span></a></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-bowenzhuti"></use></svg><span class="menu_word" style="font-size:17px"> 文章</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-guidang">                   </use></svg><span class="menu_word" style="font-size:17px"> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-biaoqian">                   </use></svg><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-fenlei">                   </use></svg><span class="menu_word" style="font-size:17px"> 分类</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-gongjuxiang"></use></svg><span class="menu_word" style="font-size:17px"> 百宝箱</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/box/gallery/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-tubiaozhizuomoban-">                   </use></svg><span class="menu_word" style="font-size:17px"> 画廊</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/navigation/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-zhishipai">                   </use></svg><span class="menu_word" style="font-size:17px"> 网站导航</span></a></li><li><a class="site-page child faa-parent animated-hover" target="_blank" rel="noopener" href="https://pan.iuoyt.com/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-yunduan">                   </use></svg><span class="menu_word" style="font-size:17px"> 云盘</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/sitv/v2/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-TV">                   </use></svg><span class="menu_word" style="font-size:17px"> SITV</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-shejiaoxinxi"></use></svg><span class="menu_word" style="font-size:17px"> 社交</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/social/moments/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-pengyouquan">                   </use></svg><span class="menu_word" style="font-size:17px"> 朋友圈</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/message-board/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-liuyanmoban">                   </use></svg><span class="menu_word" style="font-size:17px"> 留言板</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/links/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-liuchengguanli-copy">                   </use></svg><span class="menu_word" style="font-size:17px"> 友链</span></a></li></ul></div><div class="menus_item"><a class="site-page group faa-parent animated-hover hide" href="javascript:void(0);"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-guanyu"></use></svg><span class="menu_word" style="font-size:17px"> 关于</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/about/census/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-zhuzhuangtu">                   </use></svg><span class="menu_word" style="font-size:17px"> 数据</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/site/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-bokezhuanjia">                   </use></svg><span class="menu_word" style="font-size:17px"> 网站</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/me/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-iconzhengli-">                   </use></svg><span class="menu_word" style="font-size:17px"> 我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/update-records/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-he_22caozuojilu">                   </use></svg><span class="menu_word" style="font-size:17px"> 日志</span></a></li></ul></div></div><center id="name-container"><a id="page-name" href="javascript:scrollToTop()">PAGE_NAME</a></center><div id="nav-right"><div id="he-plugin-simple"><div id="none_space"></div></div><div id="search-button" style="margin-right: 5px"><a class="search faa-parent animated-hover" title="检索站内任何你想要的信息"><svg class="faa-tada icon" style="height:24px;width:24px;fill:currentColor;position:relative;top:6px" aria-hidden="true"><use xlink:href="#icon-37search"></use></svg><span> 搜索</span></a></div><a class="meihua faa-parent animated-hover" onclick="toggleWinbox()" title="美化设置-自定义你的风格" id="meihua-button"><svg class="faa-tada icon" style="height:24px;width:24px;fill:currentColor;position:relative;top:6px" aria-hidden="true"><use xlink:href="#icon-zhuti"></use></svg></a><a class="sun_moon faa-parent animated-hover" onclick="switchNightMode()" title="浅色和深色模式转换" id="nightmode-button"><svg class="faa-tada" style="height:25px;width:25px;fill:currentColor;position:relative;top:7px" viewBox="0 0 1024 1024"><use id="modeicon" xlink:href="#icon-moon">       </use></svg></a><div id="toggle-menu"><a><i class="fas fa-bars fa-fw"></i></a></div></div></div></nav><div id="page-site-info"><h1 id="site-title">照片儿</h1></div><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section></header><main class="layout" id="content-inner"><div id="page"><div id="article-container"><div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="抱歉, 这个密码看着不太对, 请再试试." data-whm="抱歉, 这个文章不能被校验, 不过您还是能看看解密后的内容.">
-  <script id="hbeData" type="hbeData" data-hmacdigest="8c766b73fc48238719ad9d686ee33ad7d8f61115ab88c320e7af9f63f38ec0ee">70c9a3df3c1632c8268724bf9343e35cd11f9023c89a4ebb556b9499d3150ffecc2efd4d3698d0a8a5a1716f2bebf2b33387ace9edb4bb375798014469655d85997b0d2e41129030decc0582b67150063cf1c010de46e7c7a893eaec7cf1f4b55790d1718b729c701e7deb123df7124482b65d9e4e9a8527640d8260af38a4638525e76675a81d01ffdaefaf6631856693efe2271d0c6c2d46eeae8482fd6d882e6896e233f3bfbfe40623088511dcf311c298ecdfc77682f2c49395b365d8f3c007f2eb715a2a9afe9b6e861b3c0b1722ef73ebd1f4a16fefae221531e58accf5c7ab2849bcb685a97a54f84880c8f14413a4cb9d34982f968ffbbeb314eaab1c1c0d1710123ba6d49564b30231cc38246faa38d003f9a631bd79acf94b52e58cacc1415bfed4ea30b8e888258197598f99e469c9e3cd958bc5a45899337eff7005e5c3ecddf116efacd088ac41a9ac35f1c230838a517489e096d679c7b7a2a93d17060966b047f5df8469f93be74d02d10d858bcab5b2ea965e45efec541dc5b7ca090343025b88a376a812aa5da9120f47adb7a1ed240ee7a2d5c33879e0410e7ee50ecb9933e81a567444a8177ae7beaa0c2b164b2542b4f889a9a8e31a242183edf9e3afee0555b06bd2e95bdbb1b5c719f35f89492a5a4f5bfacfc51a452af7ed8620f176eaf954b38eafb783160c5757aa3054127852a406dc0e7fb0f9ddc03ec97fe2b5dc700ccab36dd7dd84d9655ec44650a587a00b69ce6cd28be8919bc9f52b186b21ce510847e379ae03b985086aa4419d7260ed242a5a232f4c97c407729fd671ec69355b1429a6129fb6b5d06358b2c8e6c92dc8b1ede1c5ace13e24694e4335da22afb10fbd84322a2f7f5581747dd9baa0abce0251d6ab20df41c1bdb4eb6a1b37494c2be8878a0a0d482060cbd5cdf284c951c21abab5df499f5a9992030aee4b20af0b0071ec45800d49ec1619d52414211727b4a6aa2bb719e0bfaa501bbf48bf164f2a0af13365565af4bccd99d57b4725548039c882d09795a6ae4bdc7d439721c9e89e3afc9b20fc3f4f5f5473ebe0f8eb9b1ab8be4cf30ce44b6598b49e4753d1537543e315a62fc4bcc989a86dae61c96c582fb9c91a105679cc3d3d1c2cfca7048b82da316cd54e8a177fec6af0992bc3eb66a168fcff109c6cc36820fbc2146e776cac411caa6e1b886cf124a9a76b79dd824a23bfceb20e83956838f3ea15e30340c0d9a0276211eadbbe5456f9c384ac9dcc2e1d4710ef6d18f787e72fdd65fe5b3fd2a925ac159a62c8887d220f3992650b63d99d18085eeb6a5848a87abc26c862a3a5e5c0406fa96bc82c31dbd3466923eec21776e112deae1eb10abb35e37dbdfd69a2b3ab6495074e54581fab9f7dfdeed6d5cc67e5dff2cf0e93ab241e667766b1c8199e52680a920577c96b404243ac6b4c2e8d629e92d9af22b7c94476e25fe14bea9b4e5b050ba054344fb775b3ef252f3228cd05ce2646c19eeb9c546fb408a4cfcdc953333a325a6cc0a4aa7416a26826890613b1f334987c8c01c10f3bf9f01f2214e83d88e9d3c99a587dce7f3a1da1063b042128c020b16a5944beac638d2b9a925078d79d0f348b41f71a495be9d08c3ad5a44f2fc792733281293f7b41723f8f2126909fa6192c44589916716d539809b83bc4b2bc195a8aba487d4e4ce9094974150e734ebf34f675c76ab81ec5a3c25669ae81e7a3c00ab8ba35e872688f1a449f3482ded6c438d380f9f81a63697970c95cd3889818c3714e0d97613c975b2ad87d18e9b639f39e871d593c18d5d881c906275e12be90bc938fa4a5a44bc511205120830d1c2eb7c1c29f8ee69f04c331f2f72d55e17949b7c06c6b5ba29323447a7eb94e7d20923debce5e36809b6ce4e8f217f4216cd332ed6f8f295b7db97016817865b8cf8034df915f490d823e85ffc0069825bc9771bcc003732ead987a716c1298ba2ea697c18fc6df423d1a2fac0d2a4dc734378dbb431d5afbe5000edb1b7ed989ea05076f1c1ec7d465dc3a2ece873d6f19dc63c6aec91f7d4bdaf161fc9ee095ad2cf8fab1d2f6e973690fd3900d5c168477dc792349021a6a120a0732fd7d6019a5cebfc1dcb2e7042c23541349395428b0d5c283d07e660b7f87be9a9ae3a2be012374b890844e913099a17dd57d1c7b326d7cd5e512f160daa09cd22d47ef7b8e4ac8a562fdc9cff0d4d025a7845104aab31db5f73c63e262aa74575dd3adaee82c0fd7af7ce89dbe6c4a97a94eaa75130c2a3f5cf0565490589027f86ff94092d99a94b0985b6bea35a61c8df769c79895bd17387f276730a2daf1d2f25ae26b09caf95c8fbf62839722167b059ad43704beefa3e94d8df13c93dc04b938b9ede4d514f5e2e5ccd93197cd295e515800a4eab2664462263d38326ee5ace775c91bff732e91c1619f43e69175db32878e3e97bdff2e6d90b9f392fc5731ec0535f0cda95a73c59db897a8d6b650d61fa193ea21c50a8b34dba99d96f6324aeee56b399e8a510ee0150642d5d222502632a80d0e7e47a8016dfe7c56f6facff8e05fcef20a83d86fc7d00b2aabeb3ee944e1e8e9b60abfd2f7257fcb997d45dcd28cc117461bf4e1426e9c55782c847a2e4b02290632429575f67ac6b6db991bea20043be41cf79de1ba1e2a8c9fa184dd2754d7a7f1d41359c607b9b70f4b3e722f9b98695e55c0058200a9e25f8363edf75c099a17afc2128ad378e52688afabc374baae417134023da701b2d30186565067bd954aac23a0570a33e488360373221ed5fb3b5a0d9c417b8ec1a1a09cd2dfb6635da76dfab39ba3f0fddcd6ca17ae026f686616c482fe23225945799e7a5122b3dac1fe700718c54c3e971af7d0e158e85d69e426e73445b3aa73e19efa01587602ddc9abd1d4dd59700d24364226eb493922b0e28d8f34fdf3b4be41568ab622e350ff10e2e9d978f6ecfc3a8b0c0b92697135c7dbaed06cb229c4b2a44ace929e243cf8e6589f12cc0b1e37457de14d9a0fd4624aa88bc896bcf69d0bf983281d88e9a3d947e4b7a3f654009284048af0f8da22a37ab718f5dee6b9811092c56c8bd8a6a6aa6f0f6d993f9ab505c6ea5a9c49e48bb20cd310ee91c87bf94e7d574443d72e5504968422397937934efa4ad340e686fc61733c311fec3841e668aad65bd9035fbeeb5affa56c967a935d5ad03aa84a4409b8b3dc5f2e1d0986182a10073072d9faf91228181b770c735f5f152c1ef2ccf801b6bbf47b4a65985228d95c9c635da91f6042a42f4ba84cb8391f9b07c1f0337f88e19e90d8204ea35e174285eba638a5e446676edc52b34e1489527a2225df0de200bc7935b1ab551cb6f08be55c68cc81a04bb5856535b68dc322fddd706f23573ac041b5ceb729b71dc4b5339e5adafc8820d22a97b4a44af6c4b0e81ffb9e48f84594ccdd24c1c3399c344e636b17e3605fe7d6c02e9f313b29088b303ab06f305658d0a6f65302401262b50a4e058bb954b465970bebecb393f2c052a206aec8c4dbb70d5740d43b138f945cb4d2fdf0a851e8e24a164502fb9d30fc53b8dad1b891aa32252273160c120133a574d919bcb2383fff8d3ebe6055801f2fc371fb1ef05700b3412eb25ea92780657c9132180444c4958c148f7e901b290d229f487e6ccb212da787dedcd7068709cc29501a80e56133c705c6f57819ceca2510f30905196fff33fbd959b84e43e1a1036b819f749cd34324188628b1b5cd733f226dc8496255380d0b05ff1a88745f40d2cded28d57af4fc6d4b1bfa3aaf30f7a9f13b426135632c7e191d22bbab1df95a7bb8ba74703c352d9b9538e093b1769507d55b862585645f912d4a536806dc56510a3182a7d5366ac6670ab7eb4d68bee9b1b732034227812c86049924a7d96cb0678d39b4a32a2e3b13184ba7f83dc0b612d020352b5d30df664e15df6f6e7227f0db439718cf16949e513d363494746cf4c11c77ac3bdb709f58fe62df59f23845b9570d8a07b0c9c88f4f25c4cb7edc9dc015d46dd5c704bc46726710da48fed1ff5a4753a7134d40beddc84459912db05c8cf78de9fdfbcf585b8357880c211b46baf9f96c011b13954b4dfde181bfc433ed0f2e10f610efa0cc77dc65514dba51f3a101824b2390ba90bbd5659670a5e503452b96f12275c5db5ea8ac2643de7be4e7460e5f25912e1a0c78c1221916c60413e0c0bae043fb008e8deb11553df55bf57781d5a091c538e5f9fcc6796b6db4dcfd28734d63dfcd25942492bdba31bc3fd39b612578d36b3dadd557ce87c252392ca56cdb569f2ce1b338182e7e8f417c48adc7e453c7c4fcded5d1fa5a232471a410d84224cd3f4cca45f579b56b0af572afa89a4aa5095c1f735a90039765c437f654569e035176fc4aeb4faba7d7e030bc67ee8c0973e70269b97b98bacbd7d72326547ad3b4f26a2e02f9839ff839510ab74f2e19018a9d3f47c0e1347a99809d7be660ea126ca6f31666077057f2e385d84d59cfcd3f17adf75494ae2b2860d3c5a5b88a2916d4d099386c50d26bb7ad783a64d226ed528e9bbb1412667b1c8545fc1ad3b07d3326b45388c2194211608d2cf13cabf17868cc151f12e2e16c2bdd816022404914577cd43e46ebcf8f033616559fea81ec842b4e736a8e3231ef47d0df4b4ad51877985fa705f858bba828a65712f5b980ede3ded5b02f174cf5e6afc1cdd932d4b3b9329ee3c26d7dce63abe7b60094de2d6768eb165fe8e90d4f49309e7f3abe6aa7f7f2f14e59757166bddc41f3e84ec110863ff97d7ed203e48aa9d499c6d8f863d4d6c8fe7301a5c5bd733b6440742bbd153ce96b4c65de92103d1c50f36b40729de785391f0fc0ca91d1688311f6bf443247fa03d2c6a9e38e73d189ec1aa4f995c768dd6ccc2d756541cb6a3e8ff8fc6c6cec77ca540fdbb62635675106fbe50d92a25f1cfa6c8168543f19abe752442326b345bd1139f43afc2d9e2191950708d3e284919474eb560414913bbeb9ecd9e5289b2577cfe0b2ea2375be6b774932e024f33b788eaaaadc431524f0616fe5b650ef71977b35ccf1579dcf94831fef32b4c61d0d041a821dc29c9ba8d2408f02b6d01ad8deca2eeb0157f3a4c5517b835dc91f747af47219074eb565501de4c0055dab7badc67a05d90a315cef2a7030e234917401ab0ac9a20a3b0ef8f8b9da48f0a3dabfa9a7e706eb13324cb380fe682b72d05ae26462339b0c0ee82b88ac891f271f642aa4bb49f7f3aac0b61556f5dfd76144e6f6d3b20752589ad4cb5cdd6f3cc7e6da78e87ddf0a78daf0397d4510f9d65a718e0edc8d7aaf4032acea78f144a46c8ebcfecb19efdcbc0b935ff5e639229e0c889aa457c4dd501c88b301ca70232f2e961410a54eca4028d027bbc2b2016ad6a4c93c28ca98e0965843bc3af2c1140d1e9e173522459f413a7b61d62b2bf24edb4ae10968d3dc63aecb06e893d75d1a354613f797782836803db9375e68acd979669c0ef60cff78f84e964ed4ed70deb4cad6bb8ef21cec3fec4210108073a13080d353922fe4e65879e39aec6fee85f5d20d97a77c4c92b78a8c8923328f300884449ef693919aade064bc1d2349ded5c9c76eaa11ce86ec37110a56b0da2c58d13154bc07ce88829dfe7c4bd387e100ba1b4442471c2cacdedcd877d19f431a130fc4e60bffadda5b7c8fe84d7948238c9971023a1bac0ee1b7065bdb7c88ac5fdfcf9e2195ae924442382763ce35660b1135ba2d8cd7c40bcf69d3348cf4cf40a7924f16c0dccf11a9de88e8c8a653f6c047378c785a8f2630d4a410321a7870c1aea9eefcc27f0d871d629e35ed7236f5471f792d21109a22f1093d205e2d86a1e15d8f734003bb0ba35ee81e16eea51ad70149ed43e917105ee2f2c82480e21dd07e4ddf420e039ec24cef2571a857e5dfe8fd780ee7ae08c76f5308711f97c417a919211664d4d3abe3d4c10de3f4880b7b807ef1f7f82333e76f59756fa23302b71db29982e578af9dbfb12c85e5275f4e3bdce3cd4de5</script>
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div class="bg-animation" id="web_bg" style="background: var(--default-bg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/assets/brand/avatar.webp" onerror="this.onerror=null;this.src='/assets/r1.jpg'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">40</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">22</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-xiaofangzi"></use></svg><span class="menu_word" style="font-size:17px"> 首页</span></a></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-bowenzhuti"></use></svg><span class="menu_word" style="font-size:17px"> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-guidang"></use></svg><span class="menu_word" style="font-size:17px"> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-biaoqian"></use></svg><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-fenlei"></use></svg><span class="menu_word" style="font-size:17px"> 分类</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-gongjuxiang"></use></svg><span class="menu_word" style="font-size:17px"> 百宝箱</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/box/gallery/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-tubiaozhizuomoban-"></use></svg><span class="menu_word" style="font-size:17px"> 画廊</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/sitv/v2/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-TV"></use></svg><span class="menu_word" style="font-size:17px"> SITV</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-shejiaoxinxi"></use></svg><span class="menu_word" style="font-size:17px"> 社交</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child np-maintenance" aria-disabled="true" title="维护中"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-pengyouquan"></use></svg><span class="menu_word" style="font-size:17px"> 朋友圈</span><small>维护中</small></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/links/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-liuchengguanli-copy"></use></svg><span class="menu_word" style="font-size:17px"> 友链</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-guanyu"></use></svg><span class="menu_word" style="font-size:17px"> 关于</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child np-maintenance" aria-disabled="true" title="维护中"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-zhuzhuangtu"></use></svg><span class="menu_word" style="font-size:17px"> 数据</span><small>维护中</small></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/site/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-bokezhuanjia"></use></svg><span class="menu_word" style="font-size:17px"> 网站</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/me/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-iconzhengli-"></use></svg><span class="menu_word" style="font-size:17px"> 我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/update-records/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-he_22caozuojilu"></use></svg><span class="menu_word" style="font-size:17px"> 日志</span></a></li></ul></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/assets/brand/logo-horizontal-day.svg" alt="🌙Nightyping"></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-xiaofangzi"></use></svg><span class="menu_word" style="font-size:17px"> 首页</span></a></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-bowenzhuti"></use></svg><span class="menu_word" style="font-size:17px"> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-guidang"></use></svg><span class="menu_word" style="font-size:17px"> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-biaoqian"></use></svg><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-fenlei"></use></svg><span class="menu_word" style="font-size:17px"> 分类</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-gongjuxiang"></use></svg><span class="menu_word" style="font-size:17px"> 百宝箱</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/pages/box/gallery/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-tubiaozhizuomoban-"></use></svg><span class="menu_word" style="font-size:17px"> 画廊</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/box/sitv/v2/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-TV"></use></svg><span class="menu_word" style="font-size:17px"> SITV</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-shejiaoxinxi"></use></svg><span class="menu_word" style="font-size:17px"> 社交</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child np-maintenance" aria-disabled="true" title="维护中"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-pengyouquan"></use></svg><span class="menu_word" style="font-size:17px"> 朋友圈</span><small>维护中</small></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/social/links/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-liuchengguanli-copy"></use></svg><span class="menu_word" style="font-size:17px"> 友链</span></a></li></ul></div><div class="menus_item"><span class="site-page group faa-parent animated-hover hide" role="button" tabindex="0"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-guanyu"></use></svg><span class="menu_word" style="font-size:17px"> 关于</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child np-maintenance" aria-disabled="true" title="维护中"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-zhuzhuangtu"></use></svg><span class="menu_word" style="font-size:17px"> 数据</span><small>维护中</small></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/site/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-bokezhuanjia"></use></svg><span class="menu_word" style="font-size:17px"> 网站</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/me/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-iconzhengli-"></use></svg><span class="menu_word" style="font-size:17px"> 我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/pages/about/update-records/"><svg class="menu_icon faa-tada" aria-hidden="true" style="width:1.30em;height:1.30em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use href="/assets/brand/nav-icons.svg#icon-he_22caozuojilu"></use></svg><span class="menu_word" style="font-size:17px"> 日志</span></a></li></ul></div></div><div id="nightyping-nav-controls"><div id="search-button"><button class="search" type="button" aria-label="搜索" title="搜索"><i class="fa-search" aria-hidden="true"></i></button></div><button type="button" data-nightyping-action="appearance" aria-label="外观设置" title="外观设置"><span class="nightyping-control-icon appearance-icon" aria-hidden="true"></span></button><button type="button" data-nightyping-action="theme" aria-label="切换深浅色模式" title="切换深浅色模式"><span class="nightyping-control-icon theme-icon" aria-hidden="true"></span></button></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">照片儿</h1></div></header><main class="layout" id="content-inner"><div id="page"><div class="container" id="article-container"><div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="抱歉, 这个密码看着不太对, 请再试试." data-whm="抱歉, 这个文章不能被校验, 不过您还是能看看解密后的内容.">
+  <script id="hbeData" type="hbeData" data-hmacdigest="e490c09fc82f70bb7c6a6d0e65968e38c1bf6b97196a3e66c2fc749f8d0a614b">70c9a3df3c1632c8268724bf9343e35cd11f9023c89a4ebb556b9499d3150ffecc2efd4d3698d0a8a5a1716f2bebf2b33387ace9edb4bb375798014469655d85997b0d2e41129030decc0582b67150063cf1c010de46e7c7a893eaec7cf1f4b55790d1718b729c701e7deb123df7124482b65d9e4e9a8527640d8260af38a4638525e76675a81d01ffdaefaf6631856693efe2271d0c6c2d46eeae8482fd6d882e6896e233f3bfbfe40623088511dcf311c298ecdfc77682f2c49395b365d8f3c007f2eb715a2a9afe9b6e861b3c0b1722ef73ebd1f4a16fefae221531e58accf5c7ab2849bcb685a97a54f84880c8f14413a4cb9d34982f968ffbbeb314eaab1c1c0d1710123ba6d49564b30231cc38246faa38d003f9a631bd79acf94b52e58cacc1415bfed4ea30b8e888258197598f99e469c9e3cd958bc5a45899337eff7005e5c3ecddf116efacd088ac41a9ac35f1c230838a517489e096d679c7b7a2a93d17060966b047f5df8469f93be74d02d10d858bcab5b2ea965e45efec541dc5b7ca090343025b88a376a812aa5da9120f47adb7a1ed240ee7a2d5c33879e0410e7ee50ecb9933e81a567444a8177ae7beaa0c2b164b2542b4f889a9a8e31a242183edf9e3afee0555b06bd2e95bdbb1b5c719f35f89492a5a4f5bfacfc51a452af7ed8620f176eaf954b38eafb783160c5757aa3054127852a406dc0e7fb0f9ddc03ec97fe2b5dc700ccab36dd7dd84d9655ec44650a587a00b69ce6cd28be8919bc9f52b186b21ce510847e379ae03b985086aa4419d7260ed242a5a232f4c97c407729fd671ec69355b1429a61290de27e443ae506581040c2e55f9492ba80891f5fe16848511c542739a2f2dc3bbfa35b0a3896e9ac7879e42437f50d61a384e4f1a25a4138966fa0abfc3048445ea221ea8743756f79095e961f951105ca49a9bad50ed339e28b8807a5bcb7afa8c2e22b20f5bf3cdbe91822f70540867f9953031af49d5e06a31c140254fc3f9a6914ad760dc5960129a223481012f179a86e740f1f5855b5aa30a5216f980edcc332d7b4acde8b57dfc14afb970c31d26c9f2cd9e8abb5d419e55631607b2822e04452a9f9c386357b839d2bd6e886a37b7962f255e76530ea88ce900acd7ef22e45b20d00803fb32fbf43d7039cdc01fb6dbb0734867baa4789eea8ca2bd6abec0bf0b572a0c380cea682ea07ae264c268a4c3bb3f3e2b0690c22551e4783fcc2d9843b0ad97ab668b46a2fb0615b777d6997b4f44bebaf982765964c244e193c315b32ed93eccf3b38116edf7409292d7bfeab8cad5c97dda45e22956cb79a94257f165a7bd41ccab306185f27a9aa543d8c10df8179f50fef0f13b824142b8ab9742c1dde74327f32817785766be5cacd7f61925c0c3d534ca7ca0bf63e5cc2df4e6cb31bd19e73f28967cc8d8c14657064388b96fcd13d01ce50f42068a66f3df8295377b7d0d9ac3c7c5f3defa7ec8636d52df8e7186ec6edd79c653071e7e30e1912a70783da86c30eba99ef275496557e34f82a3995235ed7c98ffa91d4c1028c4445537de3fc1cd38e53d7793f9d31740aeb8df6c298e49aa802e2fb2f866dec58ff837cf277b20cc2951772bb5b87f0070e4d6d549d25a6025a0a12120af0990834997a9a165c12995a730ddffc6f6dd9ddb60e6ccd252a012d83e38fdca2c53fca29076ac2f9f52e7f42c91bd29d2a9c64795b60c364890219aa77a0ac25abadec981f006e5a62e12dfb7900a2af7823ec33ee718ec6884dc0a36dcd57be04782fe886c101c50abf1e6ab689d7b65b8d894d18cebd5cb284d92eabee22b7a1c7d2fa301cc1d39ada4ccecfaeca498fe8eb1f6c47f79f685e9c2e7e5f8f100a962a9aad7a2094a89200e1d8ab393c399bdfbeda4187903191bbdb20dc386a275d2509e9782da3288adba092ff266721a6ee6e6ccbba2cfcd1aace864cab30866904118ed6620f22c3a546c08271a7212c6f18744fd0ac75a133228bbd9c6161924bfc2b6c6c198b65b2879cf77033e4cc51e21c8369399f0e862fc08ea2d474550c58d6d35f60d0aaff586bb85344ff118281da6daf59f8f8a8ecbb444f092cae8cde602441c6529192c8753fc6d97106093e912841914927f394e28aced2cfdcd47d77c5fed7750b86670c391b33ad65cdfd637d6a6f149ce3a58368664237da74c5da246fdd58a357f9d6721369b21cfb7adce0e57da2b86ed2b98a7d4cbc981b1783b1a61399d82855e33941111bce3f1c95b1ba0804976bf7f55f67a43d77efef25a7eff3fba60e28ac476ea8894d2d8f535a7c046c8da8114ae7fe9c29b3c6c2efb4f8b1cc66c9cd932043f14ac84ea893666d466d5cb2703115dc51c4aaa16d91afdb91afcfe276de4002063c4aad96f75f7e505bbf7b1a6536f818f2fa1614098a5cd341efa8ccc069223a4bb08025a57c9dc9aa5f00903f1c3f2c9081d51971c5286a638c7dc3289e630ba06eb342d70030a32e14d04619d5fa97f40e5cb86ca7347a967ce5c8c942eb60bb551f57ba8d44fac5358cb947aded72afdd35f25883b95293ac58aabab0b4c4998feabee84c22b219f3e99e42e7f7d470d46274eee583118e2b294c09b0d10ed26f4be84018b50aa369eac9e6859e7bf360992ee88518ae3b9d44d7204a38c83855c81fdff9c99714e97dd1a37800b6841eb4556c98baea278f411c4a9bc609c834736d39f7c95e22b211131f3dddcba72d65d1940ef450e4f44da6403d7e53d54360be2bdfc6e7220e40769375e2295489d3cf3d97e5328243cb4067b4cf62b227e9e13c6aea6c7a9e2e397fcfd333784972ad4c6d40881bd192c7da97698ba432a2852fd75ef2e92980faad4b2d4c2c1161c4747197fad4eec6ffff22dae166ff40001f753fad172d6f8c809dbe58a94c07f54357518554e1336f1c29bb52dcd9f379e4b5928f35d352c7da48f6601810a85a809aa711a16cd98f23d353eaeafadae1763557b787a5e78ffaff00727637106a01cc548f5739977f8be05365606a7a2911b98a778a9faca9c662d5c599d60c9f0d044da12ac2127aafd8460f810521e6e01cde03453998aaf20ae57b9609822a61c27776c1a0f0b31e4e8cfbcba1d56b0c9d7fc92a568911f0244061d2bc9267f62c5b29849bbfbf4c826db30232be384a9f9cbd10e5abebc220e5d141cae6f5ee845a28acbd26895506f6fca54f0d518a55d285a935b0d93d26c9595ccb260d9201afaadc59d71bb9f01f1ccca3d9be4009b20d111fc7d617b3a2216b8799008f191fa840b6711d64eaf3b036c9cb54c7cf1fbf83f36ee23880f94c6dcef5e1e4967cc86e05308dae6715d229ea1037253c84a65f21ebda4887ad19d0be720b7b4e98491ab9b60d7ccf86b9ae7ba8e169010ebeb28929d93ce7248cec6b77aba09103560924427303da79272c2df92fede76ec4d89003e2abebea396ceb82e5c4114dce2ef38b6c1177dc76a29cc86f9cae0bce14f5ede141182b742c922b866712139a40ba6db1e117209e1540d8e8845a13b5b0ae19b77decfad32fee04dab36b181630c387ab2fefa7b3624e5b5d931cc7adab422e2278335411d1b0e648d847bee4ecb6034b69836002ef42a6f0732adac3826e7c23e348832e87306b7ac75a1a669fb2cd8a3ac333b919b4d2bfe0976fafc229f581c16733cfa7755671088ba6f8c3aedb448905dfe3e4b73582b734fcc7453f72995d96aa71fb21ab7334fd97bf50c9cfc966b571cabc562b00cd44c0168aa0000fe2ea9dc440cf62024f96d2c39a506e73fffec4fd8e8fea62896b180c002377453a20f2b1cdcba8104e6fc408cdd4bfdfd8dcdbd76db9dd6849260bacd359ac2bcd29df7295b1205d1d95a09d52cc39cf8e13700bd857adfc8aae30d7ac9dabce9b1e963022de177c3b2e1bd850fb936cb709ac012d29993484f7664d43d208c5fd4ed8bd4a71a241411d6d7789e4283e3cd5dd2bb5b3f0fed7ea102d7ebb107d1fdf6f38aa24f9a9857c274e2b6e1fe92783117a7e9bcb5bf20bc45c4593e7818d870d17f55b2598263c4014143ee0e3b2075495c148cf86b7245e226ff05fc628f35326cf47ec4d880a5808474c3eebcd3c5716c6fbf7dd54347de5fc90a0a0df0c37d386a0cc486f15bdeb0e8aea240ca1ae817822a7d14b0e56480ebbf4647ba1329739caf57ec91a858f4b9e6740f66039118d73a82fede0d9e80330089ee10355908e813adbada80c8b939475b3393cf6d82cc5fcb59075429785d2207644df087c826477795b088471fbd99c7ce0faa9d2b51e1fe3df78545dd34e3800c342f7c4dfe493d7a510d25219a9d0b56efc92762b46caeda8f47084bc2fab824720230f7e2fe4a0975ab54cd6faed25ed7f85b70407285b2c96c81bb442970c2e2f542147bc2823930094bc620091542c5fb1df1031ee2afa71028ab4e5a908e780020e69337cae114c2b031f506fdfe3c339ea0ffd882e6be52d1b94c4a25d41ba351a5372ab66b9cf085642eaa9a9c4bbbd1d39cc5adfa02f9984e8d1b6d778e1f3b531d31825bdb0381e35be441dbcd8614a621399ff13e9f97b96fec192d1f3cce049f287d0dda4f02b39d4314908be3bfd7ff82d7eaff68d9afdb2358884fc48859ce17dd658a9df985f5b38e54d7da43594d12d2d5aa0e7e6e3bef802c1e232b8bf6314f85aa771c9116e3e46ca2dda5bb19bcc423abe445d7acadaa9e4d5d6900815c6074591a725bc6f26e6ccafe2681ce1b42f20c0f62316267b29c815beff8795483a2744d97b6a33712b5b903608ad118e30cc4d3977156ea2ee1902268e05977bd2bad2371c463f7e535367235189e1dca0ff9a134c657d9a0072ebcf1c91ea8cd667e9db0b6c87a21532450dad7b1d42d01d56b504ed434aa6adfbcb27fc6b406d8a316bf6614ccc0a755562cb3fc4cc84ae632699f4101ce8152200d633a24c080f3c4a8be03e305b23d245fb196bde20bdf036b5d9892ad78defd877fdb7e139f5b5b654acaec4a7519d005dada1046339cc37255281e4a2463caf811e5223ff9c1d7a704d92f74be5bc425c5fe752a813d4c0ddbcff0bb6f09f04346a59b682e6c5f7cadd2ada4016de74571727e132d3d894c404fdf9baf3ebbbaea2a14483d5514ea19e232c1e6502513b813d022a86dde92518952aa818bc110a53fde5b624e7490654d2d7a71a4e5fd87c75aeb5c1ae2a4d8c7238991310342233a8045c082f6f4bc933b4625c6c4b9fe1aedbb847d49db113398b13dd04e6e3bdcec209135d438350f1417cc3448c2b08b73254018a4d71027dac2dde69a98a844bfd79d3a03579a85ff5f6e1153b143788de7a663a67f7c54533d28d2de5084021b0cdf3341c19d936a39d9fedfff6b50a0c16daebd39cab500dd416a7f05f9754f1ebd5a6d74a40f98a4a2298d040cb1b34fb78d9f3fe11a5471be8bb920c11a297a2640ceced8f1750968f7004c375ad9ec4acc177155139a6cb2ca9707273096f3de143227a249e5e9a2a6c0883a9a7fc7e7d18bf518c47935705caa35d8beb25f3df0bf5617305713b57f7226c4ed311ea93fee3b82df1a9a6edc7fb9734ae51c19bf1a9b7317f96d10fc57616ae6ba9701479c8c8f5f578305f0b29da3f1f5576c99d1d351258a9ac609971e94bc98932c230e5273e65f866aec7eabc853326cf6cc432749dcddb289b383dc63b6fef0480bc20ec833d0d00caf44f74dcd8574ff0f68632bcc765c1c0b43a5cec23b814d48b5a3c7a44c3447426991db7387c94dcf645f746d59e3f204c7e6e8b30a3779c42c38eb66f15e6dd9dc909258eb626f9ce4ee44918497ef787b03c953e77857f3f670b7f6d4168e8ff284fb19c6e38239c225f7ab74fd2c47a4ad3cfe4d5bcdcf16a64f5cbb73acac0024c4c49c614fc6132c435b3871efbcb0045320e04f6fe99a3603dc10e45a3d939da79ed98b306ee86f4d05a6172c5ad27bda13b5dc0b511ddaf59c6a5187c5da30fefec0065d218f4a07c85a9d0720a53305badf306dbf4df894ce461bd26c33e610f04e8db0efa23101028a305ef139a8f7af4d5c1d71ba298cf85449</script>
   <div class="hbe hbe-content">
     <div class="hbe hbe-input hbe-input-up">
       <input class="hbe hbe-input-field hbe-input-field-up" type="password" id="hbePass">
@@ -177,170 +241,78 @@
     </div>
   </div>
 </div>
-<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css"></div><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="author_top is-center"><div class="card-info-avatar"><div class="avatar-img"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://oss.iuoyt.com/resource/elements/avatar.webp" onerror="this.onerror=null;this.src='/assets/r1.jpg'" alt="avatar"/></div><div class="author-status-box"><div class="author-status"><g-emoji class="g-emoji" alias="palm_tree" fallback-src="https://lskypro.acozycotage.net/LightPicture/2022/12/fe1dc0402e623096.jpg">🐟</g-emoji><span>认真摸鱼中</span></div></div></div><b><div class="author-info__name">Royster</div></b><div class="author-info__description">人生须有抵岸的力量🌊<br/>也不乏漂游的浪漫⛵</div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">49</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">25</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="card-info-social-icons is-center"><a class="social-icon faa-parent animated-hover" href="https://github.com/roystert" target="_blank" title="Github"><svg class="social_icon faa-tada" aria-hidden="true" style="width:1.15em;height:1.15em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-github"></use></svg></a><a class="social-icon faa-parent animated-hover" href="https://gitee.com/RoysterT" target="_blank" title="Gitee"><svg class="social_icon faa-tada" aria-hidden="true" style="width:1.15em;height:1.15em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-GITEE"></use></svg></a><a class="social-icon faa-parent animated-hover" href="mailto:myblog@iuoyt.com" target="_blank" title="邮箱"><svg class="social_icon faa-tada" aria-hidden="true" style="width:1.15em;height:1.15em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-youxiang"></use></svg></a><a class="social-icon faa-parent animated-hover" href="/atom.xml" target="_blank" title="RSS"><svg class="social_icon faa-tada" aria-hidden="true" style="width:1.15em;height:1.15em;vertical-align:-0.15em;fill:currentColor;overflow:hidden;"><use xlink:href="#icon-RSS"></use></svg></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><a class="faa-parent animated-hover"><svg class="faa-tada icon" style="height:25px;width:25px;fill:currentColor;position:relative;top:5px" aria-hidden="true"><use xlink:href="#icon-gonggao"></use></svg></a><span style="font-weight:bold">公告</span></div><div class="announcement_content"><center>------ 主域名 ------<br><a target="_blank" rel="noopener" href="https://www.iuoyt.com" title="主线路（华北）"><b><font color="#5ea6e5">www.iuoyt.com</font></b></a><br>----- 入口页面 -----<br><a target="_blank" rel="noopener" href="https://blog.iuoyt.com" title=""><b><font color="#5ea6e5">blog.iuoyt.com</font></b></a><br><a target="_blank" rel="noopener" href="https://test.iuoyt.com" title=""><b><font color="#5ea6e5">test.iuoyt.com</font></b></a><br><a target="_blank" rel="noopener" href="https://githubtest.iuoyt.com" title=""><b><font color="#5ea6e5">githubtest.iuoyt.com</font></b></a><br>----- 评论头像 -----<br><a target="_blank" rel="noopener" href="https://cravatar.cn/avatars" title="点击前往cravatar.cn"><b><font color="#5ea6e5">本站使用cravatar.cn管理头像<br/>您可以点击这里前往注册</font></b></a><br>----- 我的邮箱 -----<br><a href="mailto:myblog@iuoyt.com">📬：<b><font color="#a591e0">myblog@iuoyt.com</font></b></a></center></div><div id="welcome-info"></div></div><div class="card-widget" id="newYear"><div class="item-headline"><i></i><span></span></div><div class="item-content"><div id="newYear-main"><div class="mask"></div> <p class="title"></p> <div class="newYear-time"></div> <p class="today" style="text-align: right;"></p> </div></div></div><div class="sticky_layout"><div class="card-widget card-webinfo"><div class="item-headline"><a class="faa-parent animated-hover"><svg class="faa-tada icon" style="height:25px;width:25px;fill:currentColor;position:relative;top:5px" aria-hidden="true"><use xlink:href="#icon-shujutongji2"></use></svg></a><span style="font-weight:bold">小站资讯</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">49</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">16.9w</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总访问量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2025-06-10T09:10:58.759Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer" style="background-color: transparent;"><div id="footer-wrap"><div id="ft"><div class="ft-item-1"><div class="t-top"><div class="t-t-l"><p class="ft-t t-l-t">格言🧬 </p><div class="bg-ad"><div>人生须有抵岸的力量🌊<br/>
-也不乏漂游的浪漫⛵<br/></div></div><p class="ft-t t-l-t" style="margin-top: auto;">交通枢纽<svg style="height:26px;width:26px;fill:currentColor;position:relative;top:8px" aria-hidden="true"><use xlink:href="#icon-taiyuannanzhancolour"> </use></svg></p><div class="bg-ad" style="margin-bottom: 20px;"><div style="display: flex;"><a class="meihua faa-parent animated-hover" href="https://travel.moe/go.html?travel=on" title="异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！" style="text-decoration:none;" target="_blank"> <svg class="faa-tada icon" style="height:26px;width:26px;fill:currentColor;position:relative;top:8px" aria-hidden="true"><use xlink:href="#icon-xingqiu"> </use></svg><span>异次元之旅</span></a></div></div></div><div class="t-t-r"><p class="ft-t t-l-t">猜你想看💡</p><ul class="ft-links"><li><a href="/pages/box/navigation/">网址导航</a><a href="/pages/about/update-records/">建设进程</a></li><li><a href="/pages/social/links/">我的朋友</a><a href="/pages/social/message-board/">说点什么</a></li><li><a href="/pages/about/me/">关于博主</a><a href="javascript:randomPost()">随便逛逛</a></li><li><a href="/pages/rests/games/">玩小游戏</a><a href="/pages/social/moments/">看朋友圈</a></li><li><a href="/pages/rests/memos/">哔哔一下</a><a href="/pages/box/gallery/">小站画廊</a></li><li><a href="/pages/about/census/">网站数据</a><a href="/pages/site/articles/">文章统计</a></li></ul></div></div></div><div class="ft-item-2"><p class="ft-t">推荐链接⌛</p><div class="ft-img-group"></div></div></div><div class="copyright"><span><b>&copy;2023-2025</b></span><span><b>&nbsp;&nbsp;By Royster</b></span></div>本站数据分析由<a target="_blank" title="51la网站统计" href="https://v6.51.la/land/3FI49W6PtxRahPCr"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://sdk.51.la/icon/1-1.png" style="height: 12px"/></a>和<a target="_blank" title="百度统计" href="https://tongji.baidu.com/main/overview/10000566992/overview/index"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://tongji.baidu.com/main/static/media/logo.a99c3448f6aac870cd92b4db79f16fcf.svg" style="height: 18px"/></a>支持<div id="workboard"></div><p id="ghbdages"><a class="github-badge" target="_blank" href="https://beian.miit.gov.cn/" style="margin-inline:5px" title="域名备案：粤ICP备2021022294号"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/粤_ICP_备-2021022294号-008cff" alt=""/></a><a class="github-badge" target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030502010314" style="margin-inline:5px;" title="公安备案：粤公网安备44030502010314号"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://oss.iuoyt.com/resource/elements/%E5%A4%87%E6%A1%88%E5%9B%BE%E6%A0%87.png" style="width: 16px; position: relative; top: -3px; left: -1px"/><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/粤公网安备-44030502010314号-ff0000" alt=""/></a><a class="github-badge" target="_blank" href="https://icp.gov.moe/?keyword=20230807" style="margin-inline:5px" title="本站已加入萌ICP豪华套餐，萌ICP备20230807号"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/萌ICP备-20230807-fe1384" alt=""/></a><br/><a class="github-badge" target="_blank" href="https://www.aliyun.com/" style="margin-inline:5px" title="本站项目在阿里云部署"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Hosted-阿里云-ff6a00?style=flat&amp;logo=alibabacloud" alt=""/></a><a class="github-badge" target="_blank" href="https://pages.github.com/" style="margin-inline:5px" title="本站项目在Gihbut Pages部署"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Hosted-Github-222222?style=flat&amp;logo=Github" alt=""/></a><a class="github-badge" target="_blank" href="https://vercel.com/" style="margin-inline:5px" title="本站项目在Vercel部署"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Hosted-Vercel-black?style=flat&amp;logo=Vercel" alt=""/></a><a class="github-badge" target="_blank" href="https://developers.cloudflare.com/pages/" style="margin-inline:5px" title="本站项目在Cloudflare部署"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Hosted-Cloudflare-f38020?style=flat&amp;logo=Cloudflare" alt=""/></a><a class="github-badge" target="_blank" href="https://www.netlify.com/" style="margin-inline:5px" title="本站项目在Netlify部署"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Hosted-Netlify-00C7B7?style=flat&amp;logo=netlify" alt=""/></a><br/><a class="github-badge" target="_blank" href="https://hexo.io/" style="margin-inline:5px" title="博客框架为Hexo_v7.0.0"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Frame-Hexo-0e83cd?style=flat&amp;logo=hexo" alt=""/></a><a class="github-badge" target="_blank" href="https://butterfly.js.org/" style="margin-inline:5px" title="主题版本Butterfly_v4.3.1 -&gt; 4.6.1"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Theme-Butterfly-6513df?style=flat&amp;logo=bitdefender" alt=""/></a><a class="github-badge" target="_blank" href="https://github.com/" style="margin-inline:5px" title="本站项目由Github托管"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src=" https://img.shields.io/badge/Source-Github-181717?style=flat&amp;logo=GitHub" alt=""/></a><a class="github-badge" target="_blank" href="https://user.51.la/" style="margin-inline:5px" title="本站数据分析得益于51la技术支持"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Analytics-51.la-1690FF?style=flat" alt=""/></a><a class="github-badge" target="_blank" href="https://tongji.baidu.com/" style="margin-inline:5px" title="本站数据分析得益于百度统计技术支持"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Analytics-百度统计-2932e1?style=flat&amp;logo=Baidu" alt=""/></a><a class="github-badge" target="_blank" href="http://creativecommons.org/licenses/by-nc-sa/4.0/" style="margin-inline:5px" title="本站采用知识共享署名-非商业性使用-相同方式共享4.0国际许可协议进行许可"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://img.shields.io/badge/Copyright-BY--NC--SA%204.0-d42328?style=flat&amp;logo=Claris" alt=""/></a></p></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="cache" type="button" title="清除缓存" onclick="clearCache()"><svg width="25" height="25" viewBox="0 0 1024 1024" fill="#fff"><use id="modeicon" xlink:href="#icon-qinglihuancun"></use></svg></button><a class="icon-V hidden" onclick="switchNightMode()" title="浅色和深色模式转换"><svg width="25" height="25" viewBox="0 0 1024 1024"><use id="modeicon" xlink:href="#icon-moon"></use></svg></a><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button><button class="share" type="button" title="右键模式" onclick="changeMouseMode()"><i class="fas fa-mouse"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog right_side"></i></button><button class="share" type="button" title="分享链接" onclick="share()"><i class="fas fa-share-nodes"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><i class="fas fa-arrow-up"></i><span id="percent">0<span>%</span></span></button><button id="go-down" type="button" title="直达底部" onclick="btf.scrollToDest(document.body.scrollHeight, 500)"><i class="fas fa-arrow-down"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div class="js-pjax" id="rightMenu"><div class="rightMenu-group rightMenu-small"><a class="rightMenu-item" href="javascript:window.history.back();"><i class="fa fa-arrow-left"></i></a><a class="rightMenu-item" href="javascript:window.history.forward();"><i class="fa fa-arrow-right"></i></a><a class="rightMenu-item" href="javascript:window.location.reload();"><i class="fa fa-refresh"></i></a><a class="rightMenu-item" href="javascript:rmf.scrollToTop();"><i class="fa fa-arrow-up"></i></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-text"><a class="rightMenu-item" href="javascript:rmf.copySelect();"><i class="fa fa-copy"></i><span>复制</span></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-paste"><a class="rightMenu-item" href="javascript:rmf.paste()"><i class="fa fa-copy"></i><span>粘贴</span></a><a class="rightMenu-item" href="javascript:window.open(&quot;https://www.baidu.com/s?wd=&quot;+window.getSelection().toString());window.location.reload();"><i class="fa fa-search"></i><span>百度一下</span></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-too"><a class="rightMenu-item" href="javascript:window.open(window.getSelection().toString());window.location.reload();"><i class="fa fa-link"></i><span>转到链接</span></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-post"><a class="rightMenu-item" href="javascript:rmf.copyWordsLink()"><i class="fa fa-link"></i><span>复制本文地址</span></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-to"><a class="rightMenu-item" href="javascript:rmf.openWithNewTab()"><i class="fa fa-window-restore"></i><span>在新窗口打开</span></a><a class="rightMenu-item" id="menu-too" href="javascript:rmf.open()"><i class="fa fa-link"></i><span>转到链接</span></a><a class="rightMenu-item" href="javascript:rmf.copyLink()"><i class="fa fa-copy"></i><span>复制链接</span></a></div><div class="rightMenu-group rightMenu-line hide" id="menu-img"><a class="rightMenu-item" href="javascript:rmf.saveAs()"><i class="fa fa-download"></i><span>保存图片</span></a><a class="rightMenu-item" href="javascript:rmf.openWithNewTab()"><i class="fa fa-window-restore"></i><span>在新窗口打开</span></a><a class="rightMenu-item" href="javascript:rmf.copyLink()"><i class="fa fa-copy"></i><span>复制图片链接</span></a></div><div class="rightMenu-group rightMenu-line"><a class="rightMenu-item" href="javascript:randomPost()"><i class="fa fa-paper-plane"></i><span>随便逛逛</span></a><a class="rightMenu-item" href="javascript:switchNightMode();"><i class="fa fa-moon"></i><span>昼夜切换</span></a><a class="rightMenu-item" href="/About/site/"><i class="fa fa-info-circle"></i><span>关于博客</span></a><a class="rightMenu-item" href="javascript:toggleWinbox();"><i class="fas fa-cog"></i><span>美化设置</span></a><a class="rightMenu-item" href="javascript:rmf.fullScreen();"><i class="fas fa-expand"></i><span>切换全屏</span></a><a class="rightMenu-item" href="javascript:window.print();"><i class="fa-solid fa-print"></i><span>打印页面</span></a></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://oss.iuoyt.com/resource/javascript/tw_cn.min.js"></script><script src="https://oss.iuoyt.com/resource/javascript/fancybox.umd.min.js"></script><script src="https://oss.iuoyt.com/resource/javascript/instantpage.min.js" type="module"></script><script src="https://oss.iuoyt.com/resource/javascript/lazyload.iife.min.js"></script><script>function panguFn () {
-  if (typeof pangu === 'object') pangu.autoSpacingPage()
-  else {
-    getScript('https://cdnjs.cloudflare.com/ajax/libs/pangu/4.0.7/pangu.min.js')
-      .then(() => {
-        pangu.autoSpacingPage()
-      })
-  }
-}
-
-function panguInit () {
-  if (true){
-    GLOBAL_CONFIG_SITE.isPost && panguFn()
-  } else {
-    panguFn()
-  }
-}
-
-document.addEventListener('DOMContentLoaded', panguInit)</script><script src="/js/search/local-search.js"></script><script async="async">var preloader = {
-  endLoading: () => {
-    document.body.style.overflow = 'auto';
-    document.getElementById('loading-box').classList.add("loaded")
-  },
-  initLoading: () => {
-    document.body.style.overflow = '';
-    document.getElementById('loading-box').classList.remove("loaded")
-
-  }
-}
-window.addEventListener('load',preloader.endLoading())
-setTimeout(function(){preloader.endLoading();}, 5000);
-document.getElementById('loading-box').addEventListener('click',()=> {preloader.endLoading()})</script><div class="js-pjax"><script>(()=>{
-  const init = () => {
-    twikoo.init(Object.assign({
-      el: '#twikoo-wrap',
-      envId: 'https://twikoo.iuoyt.com/',
-      region: '',
-      onCommentLoaded: function () {
-        btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
-      }
-    }, null))
-  }
-
-  const getCount = () => {
-    const countELement = document.getElementById('twikoo-count')
-    if(!countELement) return
-    twikoo.getCommentsCount({
-      envId: 'https://twikoo.iuoyt.com/',
-      region: '',
-      urls: [window.location.pathname],
-      includeReply: false
-    }).then(function (res) {
-      countELement.innerText = res[0].count
-    }).catch(function (err) {
-      console.error(err);
-    });
-  }
-
-  const runFn = () => {
-    init()
-    
-  }
-
-  const loadTwikoo = () => {
-    if (typeof twikoo === 'object') {
-      setTimeout(runFn,0)
-      return
-    } 
-    getScript('https://cdn.staticfile.org/twikoo/1.6.31/twikoo.all.min.js').then(runFn)
-  }
-
-  if ('Twikoo' === 'Twikoo' || !true) {
-    if (true) btf.loadComment(document.getElementById('twikoo-wrap'), loadTwikoo)
-    else loadTwikoo()
-  } else {
-    window.loadOtherComment = () => {
-      loadTwikoo()
-    }
-  }
-})()</script></div><script src="https://oss.iuoyt.com/resource/javascript/jquery.min.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/vue.min.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/index.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/clipboard.min.js"></script><script defer type="text/javascript" src="https://oss.iuoyt.com/resource/javascript/sweetalert2.all.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/pace.min.js"></script><script defer src="https://oss.iuoyt.com/resource/javascript/winbox.bundle.min.js"></script><script async src="//at.alicdn.com/t/c/font_3586335_hsivh70x0fm.js"></script><script async src="//at.alicdn.com/t/c/font_3636804_gr02jmjr3y9.js"></script><script async src="//at.alicdn.com/t/c/font_3612150_kfv55xn3u2g.js"></script><script async src="//at.alicdn.com/t/c/font_4170107_gscypordo5.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/runtime.js"></script><script async src="https://oss.iuoyt.com/resource/javascript/Gold-ingot.js"></script><canvas id="universe"></canvas><canvas id="snow"></canvas><canvas id="canvas_sakura"></canvas><script defer src="/js/fomal.js"></script><script>let tianliGPT_postSelector='\#post \#article-container';let tianliGPT_key='d463ce12f53cc3802f76';let tianliGPT_Title = 'Nightyping-AI';</script><script src="https://cdn1.tianli0.top/gh/zhheo/Post-Abstract-AI@0.18.1/tianli_gpt.min.js"></script><script defer="true" src="/js/utils/orlike.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/butterfly-extsrc/1.1.3/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css"></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/assets/brand/avatar.webp" onerror="this.onerror=null;this.src='/assets/r1.jpg'" alt="avatar"/></div><div class="author-info-name">Royster</div><div class="author-info-description">人生须有抵岸的力量🌊<br/>也不乏漂游的浪漫⛵</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">40</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">22</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/roystert" target="_blank" title="icon-github"><i class="Github" style="color: faa-tada;"></i></a><a class="social-icon" href="https://gitee.com/RoysterT" target="_blank" title="icon-GITEE"><i class="Gitee" style="color: faa-tada;"></i></a><a class="social-icon" href="mailto:myblog@iuoyt.com" target="_blank" title="icon-youxiang"><i class="邮箱" style="color: faa-tada;"></i></a><a class="social-icon" href="/atom.xml" target="_blank" title="icon-RSS"><i class="RSS" style="color: faa-tada;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div id="welcome-info"><strong class="welcome-title">🎉 欢迎信息 🎉</strong><p class="welcome-message">欢迎来到 Nightyping！</p></div><div class="announcement_content"><center>------ 主域名 ------<br><a target="_blank" rel="noopener" href="https://www.iuoyt.com" title="主线路（华北）"><b><font color="#5ea6e5">www.iuoyt.com</font></b></a><br>----- 入口页面 -----<br><a target="_blank" rel="noopener" href="https://blog.iuoyt.com" title=""><b><font color="#5ea6e5">blog.iuoyt.com</font></b></a><br><a target="_blank" rel="noopener" href="https://test.iuoyt.com" title=""><b><font color="#5ea6e5">test.iuoyt.com</font></b></a><br><a target="_blank" rel="noopener" href="https://githubtest.iuoyt.com" title=""><b><font color="#5ea6e5">githubtest.iuoyt.com</font></b></a><br>----- 评论头像 -----<br><a target="_blank" rel="noopener" href="https://cravatar.cn/avatars" title="点击前往cravatar.cn"><b><font color="#5ea6e5">本站使用cravatar.cn管理头像<br/>您可以点击这里前往注册</font></b></a><br>----- 我的邮箱 -----<br><a href="mailto:myblog@iuoyt.com">📬：<b><font color="#a591e0">myblog@iuoyt.com</font></b></a></center></div></div><div class="card-widget" id="newYear"><div class="item-headline"><i></i><span></span></div><div class="item-content"><div id="newYear-main"><div class="mask"></div> <p class="title"></p> <div class="newYear-time"></div> <p class="today" style="text-align: right;"></p> </div></div></div><div class="sticky_layout"><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">40</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">106k</div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-20T04:28:39.985Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div id="ft"><section><h3>格言 🧬</h3><div>人生须有抵岸的力量🌊</div><div>也不乏漂游的浪漫⛵</div><h3>交通枢纽 🚉</h3><a href="https://travel.moe/go.html?travel=on" target="_blank" rel="noopener">🪐 异次元之旅</a></section><section><h3>猜你想看 💡</h3><div class="ft-links"><a href="/archives/">文章归档</a><a href="/pages/about/update-records/">建设进程</a><a href="/pages/social/links/">我的朋友</a><a href="/pages/about/me/">关于博主</a><a href="/archives/" data-random-posts="[&quot;/posts/7effe138.html&quot;,&quot;/posts/8b048021.html&quot;,&quot;/posts/81d4d2a5.html&quot;,&quot;/posts/2013454d.html&quot;,&quot;/posts/1a959ff5.html&quot;,&quot;/posts/189553d2.html&quot;,&quot;/posts/935337f5.html&quot;,&quot;/posts/d98ef1d2.html&quot;,&quot;/posts/cbbfdcc5.html&quot;,&quot;/posts/337bc2f3.html&quot;,&quot;/posts/7c63bae8.html&quot;,&quot;/posts/79105230.html&quot;,&quot;/posts/287535e7.html&quot;,&quot;/posts/c67b19b2.html&quot;,&quot;/posts/8039f3ce.html&quot;,&quot;/posts/b38a663c.html&quot;,&quot;/posts/bb7571ed.html&quot;,&quot;/posts/7ab3ca3a.html&quot;,&quot;/posts/f9c29644.html&quot;,&quot;/posts/d51277ac.html&quot;,&quot;/posts/5a9cd021.html&quot;,&quot;/posts/cf3716a6.html&quot;,&quot;/posts/62cfef17.html&quot;,&quot;/posts/9505e307.html&quot;,&quot;/posts/896ca548.html&quot;,&quot;/posts/f31ac9c6.html&quot;,&quot;/posts/316792e4.html&quot;,&quot;/posts/b6c6dbc4.html&quot;,&quot;/posts/659b9bb9.html&quot;,&quot;/posts/3194e4c1.html&quot;,&quot;/posts/731a4ede.html&quot;,&quot;/posts/d35732cd.html&quot;,&quot;/posts/7c4ca347.html&quot;,&quot;/posts/81932b36.html&quot;,&quot;/posts/4b182ac7.html&quot;,&quot;/posts/c5812c4b.html&quot;,&quot;/posts/12149869.html&quot;,&quot;/posts/d5315100.html&quot;,&quot;/posts/e82d7e38.html&quot;,&quot;/posts/b582fb66.html&quot;]">随便逛逛</a><a href="/pages/rests/games/">玩小游戏</a><a href="/pages/box/gallery/">小站画廊</a><a href="/categories/">文章分类</a><a href="/pages/site/articles/">文章统计</a></div></section><section><h3>推荐链接 ⌛</h3><div class="ft-links"><a href="https://www.fomal.cc/" target="_blank" rel="noopener" title="Future is now 🍭🍭🍭">Fomalhaut🥝</a><a href="https://akilar.top/" target="_blank" rel="noopener" title="流水幽吟绕耳边，煦风馨语抚心弦，挥臂欲揽冰钩月，银星斟酌醉人涎。">Akilarの糖果屋</a><a href="https://zfe.space/" target="_blank" rel="noopener" title="做个有梦想的人！">小冰博客</a><a href="https://blog.anheyu.com/" target="_blank" rel="noopener" title="落霞与孤鹜齐飞，秋水共长天一色。">安知鱼</a><a href="https://www.liveout.cn/" target="_blank" rel="noopener" title="泊于互联网中的一个小窝">Echo 的小窝</a><a href="https://blog.zhheo.com/" target="_blank" rel="noopener" title="产品设计师、独立开发者、设计与科技领域自媒体博主">张洪Heo</a><a href="https://tianli-blog.club/" target="_blank" rel="noopener" title="自知之明是最可贵的知识！">Tianli</a><a href="https://www.qcqx.cn" target="_blank" rel="noopener" title="漫天倾尘,风中轻笑">轻笑Chuckle</a></div></section></div><div class="ft-badges"><a target="_blank" rel="noopener" href="https://beian.miit.gov.cn/">粤ICP备2021022294号</a><a target="_blank" rel="noopener" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030502010314">粤公网安备44030502010314号</a><a target="_blank" rel="noopener" href="https://icp.gov.moe/?keyword=20230807">萌ICP备20230807号</a><a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a><a target="_blank" rel="noopener" href="https://butterfly.js.org/">Butterfly</a><a target="_blank" rel="noopener" href="https://github.com/">GitHub</a><a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div><div id="workboard"></div><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2023 - 2026 By Royster</span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="/assets/vendor/cdnjs/fancyapps-ui/6.1.15/fancybox/fancybox.umd.min.js"></script><script src="/assets/vendor/cdnjs/instant.page/5.2.0/instantpage.min.js" type="module"></script><script src="/assets/vendor/cdnjs/vanilla-lazyload/19.1.3/lazyload.iife.min.js"></script><div class="js-pjax"></div><script src="/js/nightyping-nav.js" defer></script><script src="/js/nightyping-welcome.js" defer></script><script src="/assets/vendor/cdnjs/butterfly-extsrc/1.1.6/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
 POWERMODE.shake = false;
 POWERMODE.mobile = false;
 document.body.addEventListener('input', POWERMODE);
-</script><script id="click-show-text" src="/" data-mobile="false" data-text="富强,民主,文明,和谐,自由,平等,公正,法制,爱国,敬业,诚信,友善" data-fontsize="12px" data-random="false" async="async"></script><script src="https://oss.iuoyt.com/resource/javascript/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show","#web_bg",".js-pjax","#bibi","body > title","#app","#tag-echarts","#posts-echart","#categories-echarts"]
+</script><script src="/assets/vendor/cdnjs/pjax/0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
 
-var pjax = new Pjax({
-  elements: 'a:not([target="_blank"])',
-  selectors: pjaxSelectors,
-  cacheBust: false,
-  analytics: false,
-  scrollRestoration: false
-})
-
-document.addEventListener('pjax:send', function () {
-
-  // removeEventListener scroll 
-  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
-  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
-
-  typeof preloader === 'object' && preloader.initLoading()
-  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
-  
-  if (window.aplayers) {
-    for (let i = 0; i < window.aplayers.length; i++) {
-      if (!window.aplayers[i].options.fixed) {
-        window.aplayers[i].destroy()
-      }
-    }
-  }
-
-  typeof typed === 'object' && typed.destroy()
-
-  //reset readmode
-  const $bodyClassList = document.body.classList
-  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
-
-  typeof disqusjs === 'object' && disqusjs.destroy()
-})
-
-document.addEventListener('pjax:complete', function () {
-  window.refreshFn()
-
-  document.querySelectorAll('script[data-pjax]').forEach(item => {
-    const newScript = document.createElement('script')
-    const content = item.text || item.textContent || item.innerHTML || ""
-    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
-    newScript.appendChild(document.createTextNode(content))
-    item.parentNode.replaceChild(newScript, item)
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
   })
 
-  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
-
-  typeof chatBtnFn === 'function' && chatBtnFn()
-  typeof panguInit === 'function' && panguInit()
-
-  // google analytics
-  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
-
-  // baidu analytics
-  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
-
-  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
-
-  // prismjs
-  typeof Prism === 'object' && Prism.highlightAll()
-
-  typeof preloader === 'object' && preloader.endLoading()
-})
-
-document.addEventListener('pjax:error', (e) => {
-  if (e.request.status === 404) {
-    pjax.loadUrl('/404.html')
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
   }
-})</script><script async data-pjax src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div><!-- hexo injector body_end start --> <script data-pjax>if(document.getElementById('recent-posts') && (location.pathname ==='/'|| '/' ==='all')){
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><!-- hexo injector body_end start --> <script data-pjax>if(document.getElementById('recent-posts') && (location.pathname ==='/'|| '/' ==='all')){
     var parent = document.getElementById('recent-posts');
-    var child = '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet"><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/Markdown/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍡 Markdown系列 (3)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/Hexo/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍼 Hexo博客建站 (2)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/学习笔记/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍉 学习笔记 (33)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/LeetCode/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍟 LeetCode刷题笔记 (1)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item" style="visibility: hidden"></div><div class="magnet_item" style="visibility: hidden"></div><a class="magnet_link_more"  href="https://www.iuoyt.com/categories/" style="flex:1;text-align: center;margin-bottom: 10px;">查看更多...</a></div></div>';
+    var child = '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet"><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/Markdown/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍡 Markdown系列 (3)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/Hexo/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍼 Hexo博客建站 (2)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/学习笔记/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍉 学习笔记 (24)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item"><a class="magnet_link" href="https://www.iuoyt.com/categories/LeetCode/"><div class="magnet_link_context" style=""><span style="font-weight:500;flex:1">🍟 LeetCode刷题笔记 (1)</span><span style="padding:0px 4px;border-radius: 8px;"><i class="fas fa-arrow-circle-right"></i></span></div></a></div><div class="magnet_item" style="visibility: hidden"></div><div class="magnet_item" style="visibility: hidden"></div><a class="magnet_link_more"  href="https://www.iuoyt.com/categories/" style="flex:1;text-align: center;margin-bottom: 10px;">查看更多...</a></div></div>';
     console.log('已挂载magnet')
     parent.insertAdjacentHTML("afterbegin",child)}
      </script><style>#catalog_magnet{flex-wrap: wrap;display: flex;width:100%;justify-content:space-between;padding: 10px 10px 0 10px;align-content: flex-start;}.magnet_item{flex-basis: calc(33.333333333333336% - 5px);background: #e9e9e9;margin-bottom: 10px;border-radius: 8px;transition: all 0.2s ease-in-out;}.magnet_item:hover{background: var(--text-bg-hover)}.magnet_link_more{color:#555}.magnet_link{color:black}.magnet_link:hover{color:white}@media screen and (max-width: 600px) {.magnet_item {flex-basis: 100%;}}.magnet_link_context{display:flex;padding: 10px;font-size:16px;transition: all 0.2s ease-in-out;}.magnet_link_context:hover{padding: 10px 20px;}</style>
     <style></style><script data-pjax>
   function butterfly_swiper_injector_config(){
     var parent_div_git = document.getElementById('recent-posts');
-    var item_html = '<div class="recent-post-item" style="height: auto;width: 100%"><div class="blog-slider swiper-container-fade swiper-container-horizontal" id="swiper_container"><div class="blog-slider__wrp swiper-wrapper" style="transition-duration: 0ms;"><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://oss.iuoyt.com/img/default_cover/016.webp" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2023-07-15</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt="">Markdown语法与外挂标签写法汇总</a><div class="blog-slider__text">由Fomalhaut🥝整理的Markdown格式以及外挂标签在网页端的渲染效果。</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://oss.iuoyt.com/img/default_cover/073.webp" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2023-09-23</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt="">使用Github Desktop进行简单的团队合作开发</a><div class="blog-slider__text">借助Github Desktop，无需深入了解Git也可以使用Git仓库进行简单的团队合作。</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div></div><div class="blog-slider__pagination swiper-pagination-clickable swiper-pagination-bullets"></div></div></div>';
+    var item_html = '<div class="recent-post-item" style="height: auto;width: 100%"><div class="blog-slider swiper-container-fade swiper-container-horizontal" id="swiper_container"><div class="blog-slider__wrp swiper-wrapper" style="transition-duration: 0ms;"><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/assets/brand/covers/cover-008.webp" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2023-07-15</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt="">Markdown语法与外挂标签写法汇总</a><div class="blog-slider__text">由Fomalhaut🥝整理的Markdown格式以及外挂标签在网页端的渲染效果。</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/2013454d.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/assets/brand/covers/cover-003.webp" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2023-09-23</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt="">使用Github Desktop进行简单的团队合作开发</a><div class="blog-slider__text">借助Github Desktop，无需深入了解Git也可以使用Git仓库进行简单的团队合作。</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/79105230.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div></div><div class="blog-slider__pagination swiper-pagination-clickable swiper-pagination-bullets"></div></div></div>';
     console.log('已挂载butterfly_swiper')
     parent_div_git.insertAdjacentHTML("afterbegin",item_html)
     }
@@ -361,23 +333,7 @@ document.addEventListener('pjax:error', (e) => {
   else if (epage === cpage){
     butterfly_swiper_injector_config();
   }
-  </script><script defer src="https://oss.iuoyt.com/resource/javascript/swiper.min.js"></script><script defer data-pjax src="https://oss.iuoyt.com/resource/javascript/swiper_init.js"></script><div class="js-pjax"><script async="async">var arr = document.getElementsByClassName('recent-post-item');
-for(var i = 0;i<arr.length;i++){
-    arr[i].classList.add('wow');
-    arr[i].classList.add('animate__zoomIn');
-    arr[i].setAttribute('data-wow-duration', '2s');
-    arr[i].setAttribute('data-wow-delay', '200ms');
-    arr[i].setAttribute('data-wow-offset', '30');
-    arr[i].setAttribute('data-wow-iteration', '1');
-  }</script><script async="async">var arr = document.getElementsByClassName('card-widget');
-for(var i = 0;i<arr.length;i++){
-    arr[i].classList.add('wow');
-    arr[i].classList.add('animate__zoomIn');
-    arr[i].setAttribute('data-wow-duration', '2s');
-    arr[i].setAttribute('data-wow-delay', '200ms');
-    arr[i].setAttribute('data-wow-offset', '30');
-    arr[i].setAttribute('data-wow-iteration', '1');
-  }</script></div><script defer src="https://oss.iuoyt.com/resource/javascript/wow.min.js"></script><script defer src="https://oss.iuoyt.com/resource/javascript/wow_init.js"></script><script data-pjax src="https://oss.iuoyt.com/resource/javascript/gitcalendar.js"></script><script data-pjax>
+  </script><script defer src="/assets/legacy/resource/javascript/swiper.min.js"></script><script defer data-pjax src="/assets/legacy/resource/javascript/swiper_init.js"></script><script data-pjax src="/assets/legacy/resource/javascript/gitcalendar.js"></script><script data-pjax>
   function gitcalendar_injector_config(){
       var parent_div_git = document.getElementById('gitZone');
       var item_html = '<div class="recent-post-item" id="gitcalendarBar" style="width:100%;height:auto;padding:10px;"><style>#git_container{min-height: 320px}@media screen and (max-width:650px) {#git_container{min-height: 0px}}</style><div id="git_loading" style="width:10%;height:100%;margin:0 auto;display: block;"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50" xml:space="preserve"><path fill="#d0d0d0" d="M25.251,6.461c-10.318,0-18.683,8.365-18.683,18.683h4.068c0-8.071,6.543-14.615,14.615-14.615V6.461z" transform="rotate(275.098 25 25)"><animatetransform attributeType="xml" attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="0.6s" repeatCount="indefinite"></animatetransform></path></svg><style>#git_container{display: none;}</style></div><div id="git_container"></div></div>';

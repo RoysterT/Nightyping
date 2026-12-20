@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="36" viewBox="0 0 160 36" role="img" aria-labelledby="title">
+  <title id="title">Nightyping</title>
+  <svg x="2" y="5.5" width="24" height="25" viewBox="150 130 445 490" aria-hidden="true">
+
+    <defs>
+      <linearGradient id="left-panel" x1="176" y1="270" x2="273" y2="600" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#020C17"/>
+        <stop offset="0.34" stop-color="#031321"/>
+        <stop offset="0.68" stop-color="#091D32"/>
+        <stop offset="0.88" stop-color="#12263B"/>
+        <stop offset="1" stop-color="#1B2D39"/>
+      </linearGradient>
+      <radialGradient id="left-gold-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(279 610) rotate(-129) scale(115 105)">
+        <stop offset="0" stop-color="#FFE36F"/>
+        <stop offset="0.2" stop-color="#D7BA58" stop-opacity="0.95"/>
+        <stop offset="0.45" stop-color="#8F896C" stop-opacity="0.68"/>
+        <stop offset="0.72" stop-color="#596978" stop-opacity="0.38"/>
+        <stop offset="1" stop-color="#182B3B" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="right-panel" x1="475" y1="265" x2="570" y2="510" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#07192C"/>
+        <stop offset="0.42" stop-color="#051527"/>
+        <stop offset="0.76" stop-color="#03101E"/>
+        <stop offset="1" stop-color="#020A13"/>
+      </linearGradient>
+      <linearGradient id="diagonal-ribbon" x1="176" y1="154" x2="566" y2="584" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#061426"/>
+        <stop offset="0.18" stop-color="#081D35"/>
+        <stop offset="0.43" stop-color="#0C2543"/>
+        <stop offset="0.62" stop-color="#0E2748"/>
+        <stop offset="0.81" stop-color="#0E2645"/>
+        <stop offset="1" stop-color="#071827"/>
+      </linearGradient>
+      <linearGradient id="diagonal-depth" x1="250" y1="190" x2="460" y2="520" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#173552" stop-opacity="0.08"/>
+        <stop offset="0.48" stop-color="#1A4268" stop-opacity="0.12"/>
+        <stop offset="1" stop-color="#020A13" stop-opacity="0.12"/>
+      </linearGradient>
+      <linearGradient id="star-gold" x1="496" y1="154" x2="550" y2="239" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#FCE267"/>
+        <stop offset="0.43" stop-color="#FFE66A"/>
+        <stop offset="0.72" stop-color="#FFDA58"/>
+        <stop offset="1" stop-color="#F5C84A"/>
+      </linearGradient>
+    </defs>
+    <g stroke="#020912" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M162.5 178L279.5 295.5V610.5L187.5 539C170.5 523.5 162.5 504.5 162.5 483V178Z" fill="url(#left-panel)"/>
+      <path d="M162.5 178L279.5 295.5V610.5L187.5 539C170.5 523.5 162.5 504.5 162.5 483V178Z" fill="url(#left-gold-glow)" stroke="none"/>
+      <path d="M467 257L559 324C573 336 581.5 355 581.5 377V548L467 433.5V257Z" fill="url(#right-panel)"/>
+      <path d="M194.5 145.75C207 145.75 219 150 228 159L581.5 510V550C581.5 579.8 564 604 534.5 604C517.5 604 502 598 490.5 586L163.5 260.5L162.5 261V178C162.5 159.8 176.5 145.75 194.5 145.75Z" fill="url(#diagonal-ribbon)"/>
+      <path d="M194.5 145.75C207 145.75 219 150 228 159L581.5 510V550C581.5 579.8 564 604 534.5 604C517.5 604 502 598 490.5 586L163.5 260.5L162.5 261V178C162.5 159.8 176.5 145.75 194.5 145.75Z" fill="url(#diagonal-depth)" stroke="none"/>
+    </g>
+    <g transform="translate(22 0)" stroke="#D9A92E" stroke-width="0.8" stroke-linejoin="round">
+      <path d="M502 140C513 169 514 185 555 195C518 205 513 216 502 250C491 216 486 205 449 195C490 185 491 169 502 140Z" fill="url(#star-gold)"/>
+    </g>
+  
+  </svg>
+  <text x="31" y="26.5" font-family="Nunito, Segoe UI, Trebuchet MS, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.65">
+    <tspan fill="#142F44">Night</tspan><tspan fill="#31546D" font-weight="600">yping</tspan>
+  </text>
+</svg>

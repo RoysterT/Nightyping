@@ -1,0 +1,90 @@
+/* 导航栏一级菜单居中 */
+#nav #menus {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+#nav .menus_items {
+  /* 这个带不带都可以，本来就是inline */
+  display: inline;
+  position: absolute !important;
+  width: max-content !important;
+  left: 50% !important;
+  transform: translateX(-46%) !important;
+}
+#nav .menus_items .menus_item {
+  padding: 0 0 0 8px !important;
+}
+/* 子菜单横向展示 */
+#nav .menus_items .menus_item:hover .menus_item_child {
+  display: flex !important;
+}
+
+/* Keep the original horizontal menu usable with the current theme. */
+@media (min-width: 1101px) {
+  #nav .menus_items .menus_item .menus_item_child {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 12px;
+    animation: none;
+  }
+
+  #nav .menus_items .menus_item:focus-within .menus_item_child { display: flex; }
+  #nav .menus_item_child li a { width: auto; white-space: nowrap; }
+  #nav .menus_item > .group > .fa-chevron-down { display: none; }
+  #nav .menu_word { font-weight: 700; }
+  #nav.hide-menu .menus_items { display: none; }
+}
+
+#nav .menu_icon, #sidebar-menus .menu_icon { overflow: visible; }
+#sidebar-menus .menu_word { font-size: inherit !important; }
+.site-page.group[role="button"]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+@media (max-width: 1100px) {
+  #nav .menus_items { display: none !important; }
+  #nav #toggle-menu { display: inline-block !important; }
+}
+
+
+#nav #nightyping-nav-controls #search-button { display: flex; padding: 0; }
+#nav .site-page:not(.child)::after { content: none; }
+#nav .menus_items a:hover { text-decoration: none; }
+#nightyping-nav-controls button:focus-visible { outline: 2px solid currentColor; }
+
+html.np-switching::view-transition-old(root),
+html.np-switching::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html.np-switching::view-transition-new(root) {
+  animation: np-daybreak 620ms cubic-bezier(.35, 0, .18, 1) both;
+}
+@keyframes np-daybreak {
+  from { clip-path: circle(0 at var(--np-origin)); filter: brightness(1.18); }
+  to { clip-path: circle(var(--np-radius) at var(--np-origin)); filter: brightness(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #nightyping-nav-controls button { transition: transform .18s, background-color .18s; }
+  #nightyping-nav-controls button:hover { transform: translateY(-2px); }
+  #nightyping-nav-controls button:active { transform: scale(.92); }
+}
+
+:is(#nav, #sidebar-menus) .site-page.np-maintenance {
+  cursor: not-allowed;
+  white-space: nowrap;
+  color: var(--font-color);
+  background: transparent;
+  opacity: .72;
+}
+.np-maintenance small {
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgb(128 128 128 / 16%);
+  font-size: 12px;
+}

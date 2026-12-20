@@ -1,0 +1,43 @@
+#welcome-info {
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid var(--light-grey);
+  border-radius: 10px;
+  text-align: center;
+}
+
+#welcome-info .welcome-title { color: var(--theme-color); }
+#welcome-info .welcome-message { margin: 4px 0 0; }
+
+#loading-box.loaded { pointer-events: none; }
+
+/* Use the theme's loading lifecycle with the locally stored avatar. */
+#loading-box .loading-left-bg,
+#loading-box .loading-right-bg { background-color: #eaf2f9; }
+html[data-theme="dark"] #loading-box .loading-left-bg,
+html[data-theme="dark"] #loading-box .loading-right-bg { background-color: #191919; }
+
+#loading-box .spinner-box .configure-border-1 {
+  width: 100px;
+  height: 100px;
+  padding: 0;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #dce9f4 url("/assets/legacy/resource/elements/avatar.webp") center / cover no-repeat;
+  animation: nightyping-loading-pulse 1s ease-in-out infinite alternate;
+}
+#loading-box .configure-core,
+#loading-box .configure-border-2 { display: none; }
+#loading-box .spinner-box .loading-word { margin-top: 142px; color: #354a5f; }
+html[data-theme="dark"] #loading-box .spinner-box .loading-word { color: #e2e8f0; }
+
+@keyframes nightyping-loading-pulse {
+  from { opacity: 1; }
+  to { opacity: .65; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #loading-box .spinner-box .configure-border-1 { animation: none; }
+  #loading-box.loaded .loading-left-bg,
+  #loading-box.loaded .loading-right-bg { transition: none; }
+}
