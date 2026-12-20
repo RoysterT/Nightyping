@@ -10,6 +10,42 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "LXGW WenKai";
+  src: local("LXGW WenKai"), local("霞鹜文楷"), url("../assets/brand/fonts/LXGWRegular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiSans";
+  src: local("MiSans"), url("../assets/brand/fonts/misans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "筑紫A丸";
+  src: local("筑紫A丸"), url("../assets/brand/fonts/zhuzi.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "汉仪唐美人";
+  src: local("汉仪唐美人"), url("../assets/brand/fonts/tangmeiren.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "甜甜圈海报";
+  src: local("甜甜圈海报"), url("../assets/brand/fonts/donut.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "优设好身体";
+  src: local("优设好身体"), url("../assets/brand/fonts/youshe.woff2") format("woff2");
+  font-display: swap;
+}
+
 :root {
   --default-bg: url("../assets/brand/backgrounds/pc_day.webp");
   --darkmode-bg: url("../assets/brand/backgrounds/pc_night.webp");
@@ -213,7 +249,10 @@ html[data-theme="dark"] #blog-info .site-icon {
 .np-actions { display: flex; justify-content: space-between; position: sticky; bottom: -22px; background: var(--card-bg); padding-bottom: 12px; }
 .np-actions button { padding: 7px 18px; border-radius: 12px; color: inherit; background: #8882; }
 .np-actions button:last-child { background: var(--theme-color); color: white; }
-html.np-font body, html.np-font #content-inner .article-title { font-family: var(--np-font), sans-serif; }
+html.np-font body, html.np-font #content-inner .article-title,
+html.np-font #page-header #site-title, html.np-font #nightyping-appearance select {
+  font-family: var(--np-font), sans-serif;
+}
 html[data-theme=dark].np-neon :is(#site-title,#site-subtitle,#nav .menu_word) {
   text-shadow: 0 0 6px #fff, 0 0 16px var(--theme-color), 0 0 26px #e683fb;
 }

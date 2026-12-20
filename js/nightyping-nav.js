@@ -24,7 +24,8 @@
         <label>全站字体 <select name="font">
           <option value="">系统默认</option><option>Nightyping Title</option><option>Nightyping Mono</option>
           <option value="KaiTi, STKaiti, cursive">楷体</option><option value="SimSun, serif">宋体</option>
-          <optgroup label="需本机安装"><option value="LXGW WenKai">霞鹜文楷</option><option>MiSans</option><option>筑紫A丸</option><option>汉仪唐美人</option><option>甜甜圈海报</option><option>优设好身体</option></optgroup>
+          <option value="LXGW WenKai">霞鹜文楷</option>
+          <option>MiSans</option><option>筑紫A丸</option><option>汉仪唐美人</option><option>甜甜圈海报</option><option>优设好身体</option>
         </select></label>
         <label>主题色 <input type="color" name="accent" value="#3279b4"></label>
       </fieldset>
@@ -86,6 +87,30 @@
     }
     frame = requestAnimationFrame(tick)
   }
+  let requestedFont
+  let activeFont = ''
+  async function applyFont(font) {
+    if (font === requestedFont) return
+    requestedFont = font
+    if (font === activeFont) return
+    // Keep the previous face in use until the selected web font is ready.
+    if (font && !font.includes(',')) {
+      try {
+        const faces = await document.fonts.load('16px "' + font + '"')
+        if (!faces.length) throw new Error('Missing font face')
+      } catch {
+        if (requestedFont !== font) return
+        fields.font.value = activeFont
+        apply()
+        return
+      }
+    }
+    if (requestedFont !== font) return
+    activeFont = font
+    root.style.setProperty('--np-font', font)
+    root.classList.toggle('np-font', !!font)
+  }
+
   function apply() {
     const prefs = Object.fromEntries(inputs.map(el => [el.name, el.type === 'checkbox' ? el.checked : el.value]))
     fields.opacity.previousElementSibling.value = prefs.opacity + '%'
@@ -98,8 +123,7 @@
     style.setProperty('--panel-blur', (prefs.glass ? prefs.blur : 0) + 'px')
     style.setProperty('--theme-color', prefs.accent)
     style.setProperty('--btn-bg', prefs.accent)
-    style.setProperty('--np-font', prefs.font)
-    root.classList.toggle('np-font', !!prefs.font)
+    applyFont(prefs.font)
     root.classList.toggle('hide-aside', !prefs.aside)
     root.classList.toggle('np-neon', prefs.neon)
     let wallpaper = wallpapers[prefs.wall]
