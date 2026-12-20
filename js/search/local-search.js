@@ -157,7 +157,7 @@ class LocalSearch {
 
       let resultItem = ''
 
-      url = new URL(url, location.origin)
+      url = new URL(url.replace(/^\//, ''), document.baseURI)
       url.searchParams.append('highlight', highlightParam)
 
       if (slicesOfTitle.length !== 0) {

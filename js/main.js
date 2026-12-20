@@ -318,7 +318,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       let parsed
       try {
-        parsed = new URL(value, window.location.href)
+        parsed = new URL(value, document.baseURI)
       } catch (error) {
         return ''
       }
@@ -586,7 +586,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!target) return
 
         e.preventDefault()
-        btf.scrollToDest(btf.getEleTop(document.getElementById(decodeURI(target.getAttribute('href')).replace('#', ''))), 300)
+        btf.scrollToDest(btf.getEleTop(document.getElementById(decodeURI(target.hash).replace('#', ''))), 300)
         if (window.innerWidth < 900) {
           $cardTocLayout.classList.remove('open')
         }
@@ -632,7 +632,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       const targetLink = Array.from($tocLink).find(link => {
-        const href = link.getAttribute('href')
+        const href = link.hash
         if (!href) return false
         return decodeURI(href).replace('#', '') === decodeURI(currentId)
       })

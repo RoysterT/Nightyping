@@ -23,7 +23,7 @@ html[data-theme="dark"] #loading-box .loading-right-bg { background-color: #1919
   padding: 0;
   border: 4px solid #fff;
   border-radius: 50%;
-  background: #dce9f4 url("/assets/legacy/resource/elements/avatar.webp") center / cover no-repeat;
+  background: #dce9f4 url("../assets/legacy/resource/elements/avatar.webp") center / cover no-repeat;
   animation: nightyping-loading-pulse 1s ease-in-out infinite alternate;
 }
 #loading-box .configure-core,

@@ -304,7 +304,7 @@
         window.history.replaceState({
           url: location.href,
           title
-        }, title, anchor)
+        }, title, new URL(anchor, location.href).href)
       }
     },
 

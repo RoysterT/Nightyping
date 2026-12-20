@@ -47,7 +47,7 @@
   const wallpapers = { sky: 'linear-gradient(#7f7fd5,#86a8e7,#91eae4)', sunset: 'linear-gradient(#355c7d,#6c5b7b,#c06c84)' }
   for (const [i, file] of ['mobile_day','mobile_night', ...Array.from({ length: 8 }, (_, i) => 'cover-00' + (i + 1))].entries()) {
     const name = (i < 2 ? '手机壁纸 ' : '插画 ') + (i < 2 ? i + 1 : i - 1)
-    const path = '/assets/brand/' + (i < 2 ? 'backgrounds/' : 'covers/') + file + '.webp'
+    const path = './assets/brand/' + (i < 2 ? 'backgrounds/' : 'covers/') + file + '.webp'
     wallpapers[file] = 'url("' + path + '")'
     fields.wall.add(new Option(name, file))
     const button = document.createElement('button')

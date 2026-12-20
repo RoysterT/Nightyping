@@ -1,20 +1,20 @@
 @font-face {
   font-family: "Nightyping Title";
-  src: url("/assets/brand/fonts/title.woff2") format("woff2");
+  src: url("../assets/brand/fonts/title.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Nightyping Mono";
-  src: url("/assets/brand/fonts/mono.woff2") format("woff2");
+  src: url("../assets/brand/fonts/mono.woff2") format("woff2");
   font-display: swap;
 }
 
 :root {
-  --default-bg: url("/assets/brand/backgrounds/pc_day.webp");
-  --darkmode-bg: url("/assets/brand/backgrounds/pc_night.webp");
-  --mobileday-bg: url("/assets/brand/backgrounds/mobile_day.webp");
-  --mobilenight-bg: url("/assets/brand/backgrounds/mobile_night.webp");
+  --default-bg: url("../assets/brand/backgrounds/pc_day.webp");
+  --darkmode-bg: url("../assets/brand/backgrounds/pc_night.webp");
+  --mobileday-bg: url("../assets/brand/backgrounds/mobile_day.webp");
+  --mobilenight-bg: url("../assets/brand/backgrounds/mobile_night.webp");
   --header-bg: var(--default-bg);
 }
 
@@ -99,7 +99,7 @@ html[data-theme="dark"] {
   height: 23px;
   filter: drop-shadow(0 1px 2px #15233455);
 }
-.appearance-icon { background: url("/assets/brand/icons/zhuti.svg") center / contain no-repeat; }
+.appearance-icon { background: url("../assets/brand/icons/zhuti.svg") center / contain no-repeat; }
 .theme-icon { font: 20px/23px "Segoe UI Emoji", sans-serif; }
 .theme-icon::before { content: "🌙"; }
 html[data-theme="dark"] .theme-icon::before { content: "☀️"; }
@@ -142,12 +142,12 @@ html[data-theme="dark"][data-nightyping-background="dusk"] { --nightyping-backgr
 }
 
 html[data-theme="dark"] #blog-info .site-icon {
-  content: url("/assets/brand/logo-horizontal-night.svg");
+  content: url("../assets/brand/logo-horizontal-night.svg");
 }
 
 /* Image-backed headers use the light wordmark in either site theme. */
 #page-header:not(.not-top-img):not(.nav-fixed) #blog-info .site-icon {
-  content: url("/assets/brand/logo-horizontal-night.svg");
+  content: url("../assets/brand/logo-horizontal-night.svg");
   filter: drop-shadow(0 1px 2px rgba(7, 15, 25, .9));
 }
 
@@ -175,8 +175,8 @@ html[data-theme="dark"] #blog-info .site-icon {
   mask: var(--nav-icon, none) center / contain no-repeat;
 }
 #search-button .fa-search::before, #toggle-menu .fa-bars::before { content: none; }
-#search-button .fa-search { display: inline-block; vertical-align: middle; background: url("/assets/brand/icons/37search.svg") center / contain no-repeat; }
-#toggle-menu .fa-bars { --nav-icon: url("/assets/brand/icons/Menu.svg"); }
+#search-button .fa-search { display: inline-block; vertical-align: middle; background: url("../assets/brand/icons/37search.svg") center / contain no-repeat; }
+#toggle-menu .fa-bars { --nav-icon: url("../assets/brand/icons/Menu.svg"); }
 
 #nightyping-appearance { accent-color: var(--theme-color); }
 #nightyping-appearance fieldset {
